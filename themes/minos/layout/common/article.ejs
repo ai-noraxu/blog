@@ -1,0 +1,132 @@
+<article class="article content gallery" itemscope itemprop="blogPost">
+    <h1 class="article-title is-size-3 is-size-4-mobile" itemprop="name">
+        <% if (index) { %>
+            <a href="<%- url_for(post.link ? post.link : post.path) %>" itemprop="url"><%= post.title %></a>
+        <% } else { %>
+            <%= post.title %>
+        <% } %>
+    </h1>
+    <% if (url_for(page.path) !== '/all/index.html' && url_for(page.path) !== '/about/index.html' && url_for(page.path) !== '/link/index.html') { %>
+    <div class="article-meta columns is-variable is-1 is-multiline is-mobile is-size-7-mobile">
+        <span class="column is-narrow">
+            <% if (has_config('article.date_format') && get_config('article.date_format') === 'relative' ) { %>
+                <time datetime="<%= date_xml(post.date) %>" itemprop="datePublished"><%= format_date_full(post.date) %></time>
+            <% } else if (has_config('article.date_format') && get_config('article.date_format') === 'full' ) { %>
+                <span><%= format_date_full(post.date) %></span>
+            <% } else if (has_config('article.date_format') && get_config('article.date_format') === 'relative_full' ) { %>
+                <time datetime="<%= date_xml(post.date) %>" itemprop="datePublished"><%= format_date_full(post.date) %></time>
+                <span class="second-date-block"> (<%= format_date_full(post.date) %>)</span>
+            <% } else if (has_config('article.date_format') && get_config('article.date_format') === 'full_relative' ) { %>
+                <span><%= format_date_full(post.date) %></span>
+                <span class="second-date-block"> (<time datetime="<%= date_xml(post.date) %>" itemprop="datePublished"><%= format_date_full(post.date) %></time>)</span>
+            <% } else { %>
+                <time datetime="<%= date_xml(post.date) %>" itemprop="datePublished"><%= format_date_full(post.date) %></time>
+            <% } %>
+        </span>
+        <% if (post.categories && post.categories.length){ %>
+        <span class="column is-narrow article-category">
+            <i class="far fa-folder"></i>
+            <%- (post._categories || post.categories).map(category =>
+                    `<a class="article-category-link" href="${url_for(category.path)}">${category.name}</a>`)
+                    .join('<span>></span>') %>
+        </span>
+        <% } %>
+        <% if (!has_config('article.readtime') || get_config('article.readtime') === true) { %>
+        <span class="column is-narrow">
+            <% let words = word_count(post._content); %>
+            <% let time = duration((words / 150.0) * 60, 'seconds') %>
+            <%= `${ time.humanize() } ${ __('article.read')} (${ __('article.about') } ${ words } ${ __('article.words') })` %>
+            
+            <% if (!index) { %>
+            <span id="/<%= page.path %>"  class="leancloud_visitors" data-flag-title="Your Article Title">
+                <em class="post-meta-item-text">阅读量 </em>
+                <i class="leancloud-visitors-count"></i>
+            </span>
+            <% } %>
+        </span>
+        
+        <% } %>
+
+    </div>
+    <% } %>
+
+    <div class="article-entry is-size-6-mobile" itemprop="articleBody">
+    <% if (post.excerpt && index){ %>
+        <%- post.excerpt %>
+        <p class="article-more-link">
+            <a href="<%- url_for(post.path) %>#more"><%= __('article.read_more') %></a>
+        </p>
+    <% } else { %>
+        <%- post.content %>
+
+        <%- partial('plugins/donate') %>
+    <% } %>
+        
+       
+    </div>
+    <% if (!index && post.tags && post.tags.length){ %>
+    <div class="columns is-variable is-1 is-multiline is-mobile">
+    <% (post._tags || post.tags).forEach(tag => { %>
+        <span class="column is-narrow"><a class="tag is-light article-tag" href="<%- url_for(tag.path) %>">#<%= tag.name %></a></span>
+    <% }) %>
+    </div>
+    <% } %>
+    <% if (!index && (post.prev || post.next)) { %>
+    <div class="columns is-mobile is-multiline article-nav">
+        <span class="column is-12-mobile is-half-desktop <%= !post.prev ? 'is-hidden-mobile' : '' %> article-nav-prev">
+            <% if (post.prev){ %>
+            <a href="<%- url_for(post.prev.path) %>"><%= post.prev.title %></a>
+            <% } %>
+        </span>
+        <span class="column is-12-mobile is-half-desktop <%= !post.next ? 'is-hidden-mobile' : '' %> article-nav-next">
+            <% if (post.next){ %>
+            <a href="<%- url_for(post.next.path) %>"><%= post.next.title %></a>
+            <% } %>
+        </span>
+    </div>
+    <% } %>
+</article>
+
+<!-- <% if (!index && url_for(page.path) !== '/about/index.html' && url_for(page.path) !== '/all/index.html' && url_for(page.path) !== '/link/index.html' && has_config('share.type')) { %>
+<div class="sharebox">
+    <%- partial('share/' + get_config('share.type')) %>
+</div>
+<% } %> -->
+
+<% if (!index && url_for(page.path) !== '/about/index.html' && url_for(page.path) !== '/all/index.html' && url_for(page.path) !== '/link/index.html' && get_config('comments') && has_config('comment.type')) { %>
+<div class="comments">
+    <h3 class="title is-4"><%= __('article.comments') %></h3>
+    <%- partial('comment/' + get_config('comment.type')) %>
+</div>
+<% } %>
+
+
+  <% if (has_config('toc') && get_config('toc') === true && typeof(page.content) !== 'undefined' && toc_list(page.content).length ) { %>
+      <div class="toc-table">
+         <p class="head">目录</p>
+          <% let lastHeading = null; %>
+          <% for (let heading of toc_list(page.content)) { %>
+          <% if (lastHeading !== null && heading[0].split('.')[0] !== lastHeading) { %>
+          <% } %>
+          <% lastHeading = heading[0].split('.')[0]; %>
+          <a class="navbar-item" href="#<%= heading[1] %>">
+            <span style="opacity: 0"><%= heading[0] %>.</span>
+            &nbsp;&nbsp;<%- heading[3] === 1 ? '<span>' : '' %><%= heading[2] %><%- heading[3] === 1 ? '</span>' : '' %></a>
+          <% } %>
+         
+      </div>
+  <% } %>
+
+  <p style="
+  position: fixed;
+  border: 4px solid #f0f0f0;
+  border-radius: 15px;
+  left: 20px; width: 120px;
+  text-align: center;
+  padding: 0;
+  z-index: 10;
+  background: white;
+  bottom: 30px;">
+    
+    <img src="<%- url_for(get_config('toc_img')) %>" alt="" width="120" style="padding: 2px 0 0px;">
+  </p>

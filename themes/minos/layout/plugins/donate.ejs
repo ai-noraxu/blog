@@ -1,0 +1,12 @@
+<% if (!index && has_config('donate') && get_config('donate') === true
+&& url_for(page.path) !== '/all/index.html' && url_for(page.path) !== '/about/index.html' && url_for(page.path) !== '/link/index.html' ) { %>
+  <div id="donate" style="text-align:center; margin-top: 60px;">
+    <%- get_config('donate_message') %> 
+    <br/>
+    <img src="<%- url_for(get_config('donate_wx_img')) %>" alt="" width="180" style="margin-right: 40px;">
+    <img src="<%- url_for(get_config('focus_wx_img')) %>" alt="" width="180">
+  </div>
+
+<% } %>
+
+

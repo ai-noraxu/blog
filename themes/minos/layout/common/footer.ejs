@@ -1,0 +1,63 @@
+ <div style="text-align: center;">
+    <img src="https://pic1.imgdb.cn/item/690069693203f7be00aac620.jpg" alt="" style="width: 200px;">
+</div>
+<footer class="footer">
+    <div class="container">
+        <div style="text-align: center;">
+        <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"></a>本作品采用<a rel="license"
+                href="http://creativecommons.org/licenses/by-nc-sa/4.0/">知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议</a>进行许可。
+            </div>
+            <div class="columns content">
+
+            <div class="column is-narrow has-text-centered" style="display: flex; width: 100%;">
+                <span style="flex: 1">
+                    &copy; <%= date(new Date(), 'YYYY' ) %>
+                    <%= get_config('author') || get_config('title') %>&nbsp;
+                        <%= __('powered_by') %> <a href="http://hexo.io/" target="_blank">Hexo</a> & <a
+                                href="http://github.com/ppoffice/hexo-theme-minos">Minos</a>
+                </span>
+                <span style="flex: 1">
+                    <!-- 本文总阅读量 <span id="busuanzi_value_page_pv"></span> 次
+                    本站总访问量 <span id="busuanzi_value_site_pv"></span> 次
+                    本站总访客数 <span id="busuanzi_value_site_uv"></span> 人 -->
+                    本站总访问量<span id="busuanzi_value_site_pv" style="color: #3273dc;"></span>次
+                    本站访客数<span id="busuanzi_value_site_uv" style="color: #3273dc;"></span>人次
+                </span>
+
+            </div>
+            
+            <div class="column is-hidden-mobile"></div>
+
+            <% if (has_config('footer_links')) { %>
+                <div class="column is-narrow">
+                    <div class="columns is-mobile is-multiline is-centered">
+                        <% for (let name in get_config('footer_links')) { %>
+                            <% let link=get_config('footer_links')[name]; %>
+                                <a class="column is-narrow has-text-black" title="<%= name %>"
+                                    href="<%= typeof(link) === 'string' ? link : link.url%>">
+                                    <% if (typeof(link)==='string' ) { %>
+                                        <%= name %>
+                                            <% } else { %>
+                                                <i class="<%= link.icon %>"></i>
+                                                <% } %>
+                                </a>
+                                <% } %>
+                    </div>
+                </div>
+                <% } %>
+                    <%- partial('common/languages') %>
+
+        </div>
+        
+        <div style="justify-content: center;
+        display: flex;
+        align-items: center;">
+           
+        </div>
+
+        
+       
+
+    </div>
+
+</footer>

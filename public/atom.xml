@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>戎码一生</title>
+    <link>https://www.noraxu.com/</link>
+    
+    <image>
+      <url>https://www.noraxu.com/icon.png</url>
+      <title>戎码一生</title>
+      <link>https://www.noraxu.com/</link>
+    </image>
+    
+    <atom:link href="https://www.noraxu.com/atom.xml" rel="self" type="application/rss+xml"/>
+    
+    <description></description>
+    <pubDate>Wed, 07 Jan 2026 04:04:28 GMT</pubDate>
+    <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>纯前端怎么实现网站支付</title>
+      <link>https://www.noraxu.com/38dd21f4184e/</link>
+      <guid>https://www.noraxu.com/38dd21f4184e/</guid>
+      <pubDate>Tue, 06 Jan 2026 08:18:31 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在纯前端（不使用自有后端服务器）实现完整的支付流程能实现吗？为什么不能真的“只有前端”呢？&lt;br&gt;从技术角度看，由于支付涉及敏感密钥管理和异步状态回调，传统的“全流程”（后端生成预支付订单、验签回调、处理业务逻辑）必须有服务器参与。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/38dd21f4184e/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>一个AI好东西！</title>
+      <link>https://www.noraxu.com/42b41491f5ed/</link>
+      <guid>https://www.noraxu.com/42b41491f5ed/</guid>
+      <pubDate>Thu, 18 Dec 2025 07:55:15 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Eye2.ai 是一个免费的 AI 聚合器工具，帮助用户通过比较多个领先语言模型的回答来减少 AI 幻觉，提高输出可靠性。 它由 Tomedes 公司开发，用户只需输入一次提示，即可同时查看多个模型的响应&lt;br&gt;如果几个人工智能给出了相同的答案，那么这个答案很可能是可靠的。而如果它们的答案各不相同，你就能获得一些你可能从未想过的新思路。&lt;br&gt;简而言之，您既不浪费时间，也不浪费金钱，通过并排比较还能获得更明智的答案。简单、免费、超级实用。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/42b41491f5ed/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>关于独立开发者</title>
+      <link>https://www.noraxu.com/8b5a3054d742/</link>
+      <guid>https://www.noraxu.com/8b5a3054d742/</guid>
+      <pubDate>Thu, 04 Dec 2025 03:14:14 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;最近身边发生两个独立开发者的案例，一个朋友是跟我说，裁员了回老家单干，此前一直是上海全职资深前端，问题在于独立开发能否养活他的2个娃，生存是个实际的问题; 另外一个朋友他做起了自媒体, 一边全职开发，一边运营自媒体, 目前没有赚到什么钱，但是偶尔补贴家用还是可以的; 当年说改变世界梦想做一款好产品的少年不再为了情怀坚持了，为了生活去做独立开发. 不管是什么原因，只要你想清楚了，就去做。其实独立开发一款软件并不难，难的是要有商业思维，有运营一款产品的能力，有创业者的心态，有归零的勇气。具备了产品、运营、设计研发、销售推广、客服等这些能力，不管你参与创业或者是在大公司打工，相信都会做出一番成就的&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/8b5a3054d742/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>访问 Gemini 被拒？我的解决方案是</title>
+      <link>https://www.noraxu.com/416f0c98f346/</link>
+      <guid>https://www.noraxu.com/416f0c98f346/</guid>
+      <pubDate>Fri, 28 Nov 2025 07:49:34 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Google Gemini 3 Pro 发布后，我兴冲冲的打开了它的网页，结果【Gemini 目前不支持你所在的地区。敬请期待！】。不甘心的我尝试了很多种办法。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/416f0c98f346/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>2025年我每天都会访问的几个网站</title>
+      <link>https://www.noraxu.com/3f50a9cf29a4/</link>
+      <guid>https://www.noraxu.com/3f50a9cf29a4/</guid>
+      <pubDate>Thu, 13 Nov 2025 06:23:10 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在这个信息过载的时代，我们面临的问题是信息太多，信息本身是廉价的，甚至免费的，但我们的时间和注意力是极其昂贵的，从而导致我们信息来源太复杂，我们对事情的观点千差万别，都觉得自己想法是对的。&lt;br&gt;跟小伙伴聊着聊着，突然她说一句【我们不在同一片海域冲浪】深深触动了我，决定分享下，日常都在哪些网站逗留？&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/3f50a9cf29a4/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>作为前端开发人员如何使用 ChatGPT</title>
+      <link>https://www.noraxu.com/2d80e1e1467f/</link>
+      <guid>https://www.noraxu.com/2d80e1e1467f/</guid>
+      <pubDate>Sat, 17 Aug 2024 05:44:38 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h3 id=&quot;ChatGPT使用地址&quot;&gt;&lt;a href=&quot;#ChatGPT使用地址&quot; class=&quot;headerlink&quot; title=&quot;ChatGPT使用地址&quot;&gt;&lt;/a&gt;ChatGPT使用地址&lt;/h3&gt;&lt;p&gt;ChatGPT免费使用入口，免费共享的GPT4镜像，如图所示选择一个账号，点击 “链接” ，设置一个6位以上的密码，就可以进入使用了&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.opkfc.com/list&quot;&gt;https://www.opkfc.com/list&lt;/a&gt; &lt;/p&gt;
+&lt;/blockquote&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/2d80e1e1467f/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>好用的AI工具</title>
+      <link>https://www.noraxu.com/a4078877d414/</link>
+      <guid>https://www.noraxu.com/a4078877d414/</guid>
+      <pubDate>Sun, 25 Feb 2024 02:36:59 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;我之前分享了很多关于chatgpt的文章，我发现，越来越多的人关注这些信息，也越来越焦虑，担心着人类将被 AI 取代，人工智能可以更好地处理重复性、低效率的工作，从而让人类释放出更多的时间和精力去从事更有创造性、思维性的工作。还会带来更多新的问题，就像农业时代虽然增加了食物，让大多数人过得比原始社会更好，但仍然远非理想中的美丽天堂。&lt;br&gt;作为一名平凡的人类，跟紧时代的潮流，学习加以使用更为重要。你可能不需要理解其中复杂的内核，能提高你的个人生产力就很好了。&lt;br&gt;下面是一些好用的工具，希望能减轻你的焦虑。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/a4078877d414/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>如何开发一个谷歌浏览器插件工具</title>
+      <link>https://www.noraxu.com/077811e5a74e/</link>
+      <guid>https://www.noraxu.com/077811e5a74e/</guid>
+      <pubDate>Sun, 28 Jan 2024 07:23:05 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Chrome 是前端开发者日常使用的浏览器：拥有出色的性能、实用的开发工具和丰富的扩展。&lt;br&gt;我相信你也安装过很多优秀的插件，比如 adblock,Google 文档等，也有许多优秀的前端开发者参与开发插件，并带来了可观的收入。&lt;br&gt;在本文中，我将基于 TypeScript 模板一步一步创建 Chrome 扩展程序，告诉你 chrome 插件开发和普通网页开发有什么区别&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/077811e5a74e/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>如何优化你的博客SEO来获取流量</title>
+      <link>https://www.noraxu.com/00f512f64112/</link>
+      <guid>https://www.noraxu.com/00f512f64112/</guid>
+      <pubDate>Sat, 20 Jan 2024 07:45:20 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在如今火爆的短视频时代，我依旧相信文字的力量。直接有效，传达文字的力量直击人心。&lt;br&gt;很多技术人都拥有自己的博客，或记录，或贴广告赚银子，都需要足够的流量。&lt;br&gt;省流：在本文中，我们将讨论一些基于 next.js 关键的 seo 技术实操，帮助你优化网站的 SEO，从而吸引更多的读者，并扩大网站的影响力和公众力。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/00f512f64112/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>好玩有趣的HTML标签</title>
+      <link>https://www.noraxu.com/91c73277218b/</link>
+      <guid>https://www.noraxu.com/91c73277218b/</guid>
+      <pubDate>Wed, 09 Aug 2023 02:38:23 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;我发现很多前端开发工程师会自己基于成熟的 ui 库开封装一些组件，而不是使用原始的 HTML。希望本文能为你的项目带来些新思路。&lt;/p&gt;
+&lt;p&gt;下面列举些 9 个有趣的 HTML 标签和属性，也希望你来补充些，请留言告诉我。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/91c73277218b/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>React18 | useTransition</title>
+      <link>https://www.noraxu.com/c89b26425a28/</link>
+      <guid>https://www.noraxu.com/c89b26425a28/</guid>
+      <pubDate>Thu, 27 Jul 2023 06:50:41 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;React18 所做的最有趣的实现是并发性，我们可以优先考虑某些状态而不是其他状态，以便我们可以保持网站的整体用户体验响应。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/c89b26425a28/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>Typescript 4.5 | 新特性总结来了</title>
+      <link>https://www.noraxu.com/2663bc10b94f/</link>
+      <guid>https://www.noraxu.com/2663bc10b94f/</guid>
+      <pubDate>Thu, 27 Jul 2023 06:43:19 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Typescript 4.5 提供了许多有用的功能。我们应该花些时间了解这些功能，以便在日常编码中加以利用，提高代码质量。这些功能有助于优化代码，提高代码的可读性和可维护性。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/2663bc10b94f/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>做一个游戏小项目有多简单？</title>
+      <link>https://www.noraxu.com/717f27dc65d0/</link>
+      <guid>https://www.noraxu.com/717f27dc65d0/</guid>
+      <pubDate>Fri, 07 Jul 2023 03:20:48 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;认识一个朋友，学了很多年的 python, 还停留在 helloworld 阶段，每次拿起又放下，是不是很熟悉？每天都在想，我要学编程，我要学编程，但是又不知道从何学起，学了一点又不知道怎么用，这样的循环往复，最后就放弃了。其实任何知识的学习一定是源于内心的真实的喜欢，带给你正向的热情和感动。才会让你一直坚持下去。不管 debugger 多少次，bug 多少次，都不会放弃。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/717f27dc65d0/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>2023年你需要知道的10个有用的CSS工具</title>
+      <link>https://www.noraxu.com/81fc7c0f9e5d/</link>
+      <guid>https://www.noraxu.com/81fc7c0f9e5d/</guid>
+      <pubDate>Wed, 05 Jul 2023 06:30:08 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;优秀的 CSS 工具列表，帮助你提高作为一个 css 开发者的生产力。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/81fc7c0f9e5d/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>8个JavaScript技巧</title>
+      <link>https://www.noraxu.com/75609faca357/</link>
+      <guid>https://www.noraxu.com/75609faca357/</guid>
+      <pubDate>Mon, 03 Jul 2023 06:55:09 GMT</pubDate>
+      
+      <description>JavaScript</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/JavaScript/">JavaScript</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/JavaScript/">JavaScript</category>
+      
+      
+      <comments>https://www.noraxu.com/75609faca357/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>PC网站如何实现微信扫码登录</title>
+      <link>https://www.noraxu.com/338a7dc81d45/</link>
+      <guid>https://www.noraxu.com/338a7dc81d45/</guid>
+      <pubDate>Thu, 29 Jun 2023 02:25:36 GMT</pubDate>
+      
+      <description>PC网站如何实现微信扫码登录</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/uniapp/">uniapp</category>
+      
+      <category domain="https://www.noraxu.com/categories/vue/">vue</category>
+      
+      <category domain="https://www.noraxu.com/categories/eggjs/">eggjs</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/uniapp/">uniapp</category>
+      
+      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
+      
+      <category domain="https://www.noraxu.com/tags/eggjs/">eggjs</category>
+      
+      
+      <comments>https://www.noraxu.com/338a7dc81d45/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>2款免费好用的AI工具</title>
+      <link>https://www.noraxu.com/558ff96f4752/</link>
+      <guid>https://www.noraxu.com/558ff96f4752/</guid>
+      <pubDate>Tue, 27 Jun 2023 08:10:30 GMT</pubDate>
+      
+      <description>AI</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/AI/">AI</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/AI/">AI</category>
+      
+      
+      <comments>https://www.noraxu.com/558ff96f4752/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>关于npm你知道多少？</title>
+      <link>https://www.noraxu.com/0c73e67dfff5/</link>
+      <guid>https://www.noraxu.com/0c73e67dfff5/</guid>
+      <pubDate>Tue, 27 Jun 2023 07:26:06 GMT</pubDate>
+      
+      <description>npm是Node.js的包管理器，用于安装、管理和共享JavaScript代码包。它是Node.js生态系统中最受欢迎的工具之一。</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/JavaScript/">JavaScript</category>
+      
+      <category domain="https://www.noraxu.com/categories/npm/">npm</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/npm/">npm</category>
+      
+      
+      <comments>https://www.noraxu.com/0c73e67dfff5/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>什么？听说你还没用上GitHub Copilot</title>
+      <link>https://www.noraxu.com/80546147781c/</link>
+      <guid>https://www.noraxu.com/80546147781c/</guid>
+      <pubDate>Wed, 21 Jun 2023 07:28:22 GMT</pubDate>
+      
+      <description>工具</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/GitHub/">GitHub</category>
+      
+      <category domain="https://www.noraxu.com/categories/Copilot/">Copilot</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/%E5%B7%A5%E5%85%B7/">工具</category>
+      
+      
+      <comments>https://www.noraxu.com/80546147781c/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>2023年这7个项目可以帮助你成为前端高手</title>
+      <link>https://www.noraxu.com/2f1004620f41/</link>
+      <guid>https://www.noraxu.com/2f1004620f41/</guid>
+      <pubDate>Wed, 21 Jun 2023 03:09:35 GMT</pubDate>
+      
+      <description>JavaScript, vue, react, 前端框架</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/JavaScript/">JavaScript</category>
+      
+      <category domain="https://www.noraxu.com/categories/Vue/">Vue</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/JavaScript/">JavaScript</category>
+      
+      
+      <comments>https://www.noraxu.com/2f1004620f41/#disqus_thread</comments>
+      
+    </item>
+    
+  </channel>
+</rss>

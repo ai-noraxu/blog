@@ -23,7 +23,7 @@
     <meta name="description" content="微信小程序开发，uniapp开发">
 <meta property="og:type" content="article">
 <meta property="og:title" content="uniapp大项目如何瘦身">
-<meta property="og:url" content="https://www.noraxu.com/778b2c51e967/index.html">
+<meta property="og:url" content="https://www.noraxu.com/2de17add2d4a/index.html">
 <meta property="og:site_name" content="戎码一生">
 <meta property="og:description" content="微信小程序开发，uniapp开发">
 <meta property="og:locale" content="zh_CN">
@@ -31,7 +31,7 @@
 <meta property="og:image" content="https://pic.imgdb.cn/item/6329307316f2c2beb16e7146.png">
 <meta property="og:image" content="https://pic.imgdb.cn/item/632930bf16f2c2beb16eba3e.png">
 <meta property="og:image" content="https://pic.imgdb.cn/item/632932de16f2c2beb170cca5.png">
-<meta property="article:published_time" content="2022-12-27T02:54:49.842Z">
+<meta property="article:published_time" content="2026-01-07T05:42:05.931Z">
 <meta property="article:modified_time" content="2022-12-27T02:54:49.843Z">
 <meta property="article:author" content="noraxu">
 <meta property="article:tag" content="uniapp">
@@ -256,7 +256,7 @@
     <div class="article-meta columns is-variable is-1 is-multiline is-mobile is-size-7-mobile">
         <span class="column is-narrow">
             
-                <time datetime="2022-12-27T02:54:49.842Z" itemprop="datePublished">12月 27 2022</time>
+                <time datetime="2026-01-07T05:42:05.931Z" itemprop="datePublished">1月 7 2026</time>
             
         </span>
         
@@ -272,7 +272,7 @@
             6 分钟 读完 (约 871 字)
             
             
-            <span id="/778b2c51e967/"  class="leancloud_visitors" data-flag-title="Your Article Title">
+            <span id="/2de17add2d4a/"  class="leancloud_visitors" data-flag-title="Your Article Title">
                 <em class="post-meta-item-text">阅读量 </em>
                 <i class="leancloud-visitors-count"></i>
             </span>
@@ -298,7 +298,7 @@
 <h3 id="添加配置"><a href="#添加配置" class="headerlink" title="添加配置"></a>添加配置</h3><ul>
 <li>pages.json</li>
 </ul>
-<figure class="highlight plaintext hljs"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line">"mp-weixin" : {</span><br><span class="line">  "appid" : "wx01a0a0b420ef4c14",</span><br><span class="line">  "setting" : {</span><br><span class="line">    "urlCheck" : false,</span><br><span class="line">    "es6" : true,</span><br><span class="line">    "minified" : true // 重要</span><br><span class="line">  },</span><br><span class="line">  "optimization" : {</span><br><span class="line">    "subPackages" : true // 重要</span><br><span class="line">  },</span><br><span class="line">  "usingComponents" : true, // 重要</span><br><span class="line">  "uniStatistics" : {</span><br><span class="line">    "enable" : false</span><br><span class="line">  },</span><br><span class="line">  "permission" : {</span><br><span class="line">    "scope.userLocation" : {</span><br><span class="line">      "desc" : "您的位置将用于绑定您的区域"</span><br><span class="line">    }</span><br><span class="line">  }</span><br><span class="line"> }</span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight plaintext hljs"><table><tbody><tr><td class="code"><pre><span class="line">"mp-weixin" : {</span><br><span class="line">  "appid" : "wx01a0a0b420ef4c14",</span><br><span class="line">  "setting" : {</span><br><span class="line">    "urlCheck" : false,</span><br><span class="line">    "es6" : true,</span><br><span class="line">    "minified" : true // 重要</span><br><span class="line">  },</span><br><span class="line">  "optimization" : {</span><br><span class="line">    "subPackages" : true // 重要</span><br><span class="line">  },</span><br><span class="line">  "usingComponents" : true, // 重要</span><br><span class="line">  "uniStatistics" : {</span><br><span class="line">    "enable" : false</span><br><span class="line">  },</span><br><span class="line">  "permission" : {</span><br><span class="line">    "scope.userLocation" : {</span><br><span class="line">      "desc" : "您的位置将用于绑定您的区域"</span><br><span class="line">    }</span><br><span class="line">  }</span><br><span class="line"> }</span><br></pre></td></tr></tbody></table></figure>
 
 <ul>
 <li><p>package.json</p>
@@ -314,7 +314,7 @@
 <ul>
 <li><p>引入包 </p>
 <p>统一使用@，因为有分包的页面，路径已经变了</p>
-<figure class="highlight js hljs"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="hljs-keyword">import</span> api <span class="hljs-keyword">from</span> <span class="hljs-string">"@/api/index.js"</span>;</span><br><span class="line"><span class="hljs-keyword">import</span> { getDictionary } <span class="hljs-keyword">from</span> <span class="hljs-string">"@/common/util.js"</span>;</span><br></pre></td></tr></tbody></table></figure></li>
+<figure class="highlight js hljs"><table><tbody><tr><td class="code"><pre><span class="line"><span class="hljs-keyword">import</span> api <span class="hljs-keyword">from</span> <span class="hljs-string">"@/api/index.js"</span>;</span><br><span class="line"><span class="hljs-keyword">import</span> { getDictionary } <span class="hljs-keyword">from</span> <span class="hljs-string">"@/common/util.js"</span>;</span><br></pre></td></tr></tbody></table></figure></li>
 </ul>
 <h3 id="删掉项目多余插件，资源，不使用体积大的插件"><a href="#删掉项目多余插件，资源，不使用体积大的插件" class="headerlink" title="删掉项目多余插件，资源，不使用体积大的插件"></a>删掉项目多余插件，资源，不使用体积大的插件</h3><ul>
 <li>比如axios，使用自带的uni.request</li>
@@ -324,7 +324,7 @@
 <li>方法1：使用图片压缩工具<a target="_blank" rel="noopener" href="https://tinify.cn/"><code>https://tinify.cn/</code></a>，压缩图片</li>
 <li>方法2：可以放到线上的图片尽量放在线上，使用cdn或者放在固定服务器上，最好和域名服务器同域名</li>
 </ul>
-<h3 id="开发中注意事项"><a href="#开发中注意事项" class="headerlink" title="开发中注意事项"></a>开发中注意事项</h3><h4 id="使用单位rpx"><a href="#使用单位rpx" class="headerlink" title="使用单位rpx"></a>使用单位rpx</h4>  <figure class="highlight css hljs"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="hljs-selector-tag">text</span> {</span><br><span class="line">  <span class="hljs-attribute">width</span>: <span class="hljs-number">60</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">height</span>: <span class="hljs-number">34</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">line-height</span>: <span class="hljs-number">34</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">font-size</span>: <span class="hljs-number">20</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">6</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">margin-left</span>: <span class="hljs-number">30</span>rpx;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
+<h3 id="开发中注意事项"><a href="#开发中注意事项" class="headerlink" title="开发中注意事项"></a>开发中注意事项</h3><h4 id="使用单位rpx"><a href="#使用单位rpx" class="headerlink" title="使用单位rpx"></a>使用单位rpx</h4>  <figure class="highlight css hljs"><table><tbody><tr><td class="code"><pre><span class="line"><span class="hljs-selector-tag">text</span> {</span><br><span class="line">  <span class="hljs-attribute">width</span>: <span class="hljs-number">60</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">height</span>: <span class="hljs-number">34</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">line-height</span>: <span class="hljs-number">34</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">font-size</span>: <span class="hljs-number">20</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">6</span>rpx;</span><br><span class="line">  <span class="hljs-attribute">margin-left</span>: <span class="hljs-number">30</span>rpx;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 
 <h4 id="使用弹性布局"><a href="#使用弹性布局" class="headerlink" title="使用弹性布局"></a>使用弹性布局</h4><p>  推荐阅读文章：<a target="_blank" rel="noopener" href="http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html">http://www.ruanyifeng.com/blog/2015/07/flex-grammar.html</a></p>
 <p>  demo: <a target="_blank" rel="noopener" href="https://codepen.io/enxaneta/pen/adLPwv">https://codepen.io/enxaneta/pen/adLPwv</a></p>
@@ -332,7 +332,7 @@
 <h4 id="降低代码量"><a href="#降低代码量" class="headerlink" title="降低代码量"></a>降低代码量</h4><p>  uview-ui库能满足需求的尽量多使用，不要自己重新写css </p>
 <h4 id="页面组件能复用就复用，页面也是如此"><a href="#页面组件能复用就复用，页面也是如此" class="headerlink" title="页面组件能复用就复用，页面也是如此"></a>页面组件能复用就复用，页面也是如此</h4><p>  新建/编辑/详情应该是同一套代码。页面元素一样的话，一个页面来写的话，后续补充也是比较轻便</p>
 <h4 id="页面跳转"><a href="#页面跳转" class="headerlink" title="页面跳转"></a>页面跳转</h4><p>  encodeURIComponent url比较长有空格有特殊字符可以使用<br>  decodeURIComponent 不写会在小程序中报错，h5、Android不报错</p>
-  <figure class="highlight js hljs"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"> <span class="hljs-comment">// 跳转页面</span></span><br><span class="line"> uni.<span class="title function_">navigateTo</span>({</span><br><span class="line">   <span class="hljs-attr">url</span>: <span class="hljs-string">"/nursing/orderDetail?kh05="</span> + <span class="hljs-built_in">encodeURIComponent</span>(<span class="title class_">JSON</span>.<span class="title function_">stringify</span>(e))</span><br><span class="line"> });</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"> <span class="hljs-comment">// 跳转后页面接收参数</span></span><br><span class="line"><span class="hljs-attr">onLoad</span>: <span class="hljs-keyword">function</span> (<span class="hljs-params">option</span>) {</span><br><span class="line">   <span class="hljs-comment">//option为object类型，会序列化上个页面传递的参数</span></span><br><span class="line">   <span class="variable language_">this</span>.<span class="hljs-property">kh05</span> = <span class="title class_">JSON</span>.<span class="title function_">parse</span>(<span class="hljs-built_in">decodeURIComponent</span>(option.<span class="hljs-property">kh05</span>)); <span class="hljs-comment">//打印出上个页面传递的参数。</span></span><br><span class="line"> },</span><br></pre></td></tr></tbody></table></figure>
+  <figure class="highlight js hljs"><table><tbody><tr><td class="code"><pre><span class="line"> <span class="hljs-comment">// 跳转页面</span></span><br><span class="line"> uni.<span class="title function_">navigateTo</span>({</span><br><span class="line">   <span class="hljs-attr">url</span>: <span class="hljs-string">"/nursing/orderDetail?kh05="</span> + <span class="hljs-built_in">encodeURIComponent</span>(<span class="title class_">JSON</span>.<span class="title function_">stringify</span>(e))</span><br><span class="line"> });</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"> <span class="hljs-comment">// 跳转后页面接收参数</span></span><br><span class="line"><span class="hljs-attr">onLoad</span>: <span class="hljs-keyword">function</span> (<span class="hljs-params">option</span>) {</span><br><span class="line">   <span class="hljs-comment">//option为object类型，会序列化上个页面传递的参数</span></span><br><span class="line">   <span class="variable language_">this</span>.<span class="hljs-property">kh05</span> = <span class="title class_">JSON</span>.<span class="title function_">parse</span>(<span class="hljs-built_in">decodeURIComponent</span>(option.<span class="hljs-property">kh05</span>)); <span class="hljs-comment">//打印出上个页面传递的参数。</span></span><br><span class="line"> },</span><br></pre></td></tr></tbody></table></figure>
 
 <h4 id="小程序开发者工具会编译报错"><a href="#小程序开发者工具会编译报错" class="headerlink" title="小程序开发者工具会编译报错"></a>小程序开发者工具会编译报错</h4><p>  一片红的时候，不要慌，检查下你的page.json不能出现多余的逗号和注释</p>
 <p>  <img src="https://pic.imgdb.cn/item/632932de16f2c2beb170cca5.png"></p>
@@ -363,12 +363,12 @@
     <div class="columns is-mobile is-multiline article-nav">
         <span class="column is-12-mobile is-half-desktop  article-nav-prev">
             
-            <a href="/2725a7f66451/">用uniapp开发一个新闻小程序</a>
+            <a href="/c1a4a922dc70/">为什么说数字输入框是最最难用</a>
             
         </span>
         <span class="column is-12-mobile is-half-desktop  article-nav-next">
             
-            <a href="/1325858d7087/">如何免费快速搭建一个在线购物商城</a>
+            <a href="/38dd21f4184e/">纯前端怎么实现网站支付</a>
             
         </span>
     </div>

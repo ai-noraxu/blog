@@ -213,7 +213,7 @@
 <h3 id="将模板字符串类型作为判别因素"><a href="#将模板字符串类型作为判别因素" class="headerlink" title="将模板字符串类型作为判别因素"></a>将模板字符串类型作为判别因素</h3><p>该功能使 Typescript 能够识别并成功地对以模板字符串作为类型的值进行类型检查。下面是一个示例：<br><img src="/2663bc10b94f/2.webp"></p>
 <p>使用 Typescript4.4 或更旧版本时，上述代码的类型检查会失败，但现在使用 Typescript4.5 可以成功进行类型检查。</p>
 <h3 id="禁用导入省略"><a href="#禁用导入省略" class="headerlink" title="禁用导入省略"></a>禁用导入省略</h3><p>在某些情况下，TypeScript 无法检测到您正在使用导入。例如，下面的代码</p>
-<figure class="highlight js hljs"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="hljs-keyword">import</span> { <span class="title class_">Animal</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"./animal.js"</span>;</span><br><span class="line"><span class="hljs-built_in">eval</span>(<span class="hljs-string">"console.log(new Animal().isDangerous())"</span>);</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight js hljs"><table><tbody><tr><td class="code"><pre><span class="line"><span class="hljs-keyword">import</span> { <span class="title class_">Animal</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"./animal.js"</span>;</span><br><span class="line"><span class="hljs-built_in">eval</span>(<span class="hljs-string">"console.log(new Animal().isDangerous())"</span>);</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
 
 
 

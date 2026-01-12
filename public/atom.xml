@@ -15,7 +15,7 @@
     <atom:link href="https://www.noraxu.com/atom.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Wed, 07 Jan 2026 07:33:45 GMT</pubDate>
+    <pubDate>Wed, 07 Jan 2026 07:36:36 GMT</pubDate>
     <generator>http://hexo.io/</generator>
     
     <item>
@@ -32,6 +32,81 @@
       
       
       <comments>https://www.noraxu.com/0d4db5dbe4ce/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>用uniapp开发一个新闻小程序</title>
+      <link>https://www.noraxu.com/1d16d5515b69/</link>
+      <guid>https://www.noraxu.com/1d16d5515b69/</guid>
+      <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
+      
+      <description>微信小程序开发，uniapp开发</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/uniapp/">uniapp</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/uniapp/">uniapp</category>
+      
+      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
+      
+      <category domain="https://www.noraxu.com/tags/%E5%B0%8F%E7%A8%8B%E5%BA%8F/">小程序</category>
+      
+      <category domain="https://www.noraxu.com/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
+      
+      
+      <comments>https://www.noraxu.com/1d16d5515b69/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>为什么说数字输入框是最最难用</title>
+      <link>https://www.noraxu.com/c1a4a922dc70/</link>
+      <guid>https://www.noraxu.com/c1a4a922dc70/</guid>
+      <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
+      
+      <description>数字输入框</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/%E7%BF%BB%E8%AF%91/">翻译</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/%E7%BF%BB%E8%AF%91/">翻译</category>
+      
+      
+      <comments>https://www.noraxu.com/c1a4a922dc70/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>uniapp大项目如何瘦身</title>
+      <link>https://www.noraxu.com/2de17add2d4a/</link>
+      <guid>https://www.noraxu.com/2de17add2d4a/</guid>
+      <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
+      
+      <description>微信小程序开发，uniapp开发</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/uniapp/">uniapp</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/uniapp/">uniapp</category>
+      
+      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
+      
+      <category domain="https://www.noraxu.com/tags/%E5%B0%8F%E7%A8%8B%E5%BA%8F/">小程序</category>
+      
+      <category domain="https://www.noraxu.com/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
+      
+      
+      <comments>https://www.noraxu.com/2de17add2d4a/#disqus_thread</comments>
       
     </item>
     
@@ -324,73 +399,6 @@
       
       
       <comments>https://www.noraxu.com/338a7dc81d45/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>2款免费好用的AI工具</title>
-      <link>https://www.noraxu.com/558ff96f4752/</link>
-      <guid>https://www.noraxu.com/558ff96f4752/</guid>
-      <pubDate>Tue, 27 Jun 2023 08:10:30 GMT</pubDate>
-      
-      <description>AI</description>
-      
-      
-      
-      
-      <category domain="https://www.noraxu.com/categories/AI/">AI</category>
-      
-      
-      <category domain="https://www.noraxu.com/tags/AI/">AI</category>
-      
-      
-      <comments>https://www.noraxu.com/558ff96f4752/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>关于npm你知道多少？</title>
-      <link>https://www.noraxu.com/0c73e67dfff5/</link>
-      <guid>https://www.noraxu.com/0c73e67dfff5/</guid>
-      <pubDate>Tue, 27 Jun 2023 07:26:06 GMT</pubDate>
-      
-      <description>npm是Node.js的包管理器，用于安装、管理和共享JavaScript代码包。它是Node.js生态系统中最受欢迎的工具之一。</description>
-      
-      
-      
-      
-      <category domain="https://www.noraxu.com/categories/JavaScript/">JavaScript</category>
-      
-      <category domain="https://www.noraxu.com/categories/npm/">npm</category>
-      
-      
-      <category domain="https://www.noraxu.com/tags/npm/">npm</category>
-      
-      
-      <comments>https://www.noraxu.com/0c73e67dfff5/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>什么？听说你还没用上GitHub Copilot</title>
-      <link>https://www.noraxu.com/80546147781c/</link>
-      <guid>https://www.noraxu.com/80546147781c/</guid>
-      <pubDate>Wed, 21 Jun 2023 07:28:22 GMT</pubDate>
-      
-      <description>工具</description>
-      
-      
-      
-      
-      <category domain="https://www.noraxu.com/categories/GitHub/">GitHub</category>
-      
-      <category domain="https://www.noraxu.com/categories/Copilot/">Copilot</category>
-      
-      
-      <category domain="https://www.noraxu.com/tags/%E5%B7%A5%E5%85%B7/">工具</category>
-      
-      
-      <comments>https://www.noraxu.com/80546147781c/#disqus_thread</comments>
       
     </item>
     

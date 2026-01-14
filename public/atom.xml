@@ -15,8 +15,25 @@
     <atom:link href="https://www.noraxu.com/atom.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Wed, 07 Jan 2026 07:36:36 GMT</pubDate>
+    <pubDate>Wed, 14 Jan 2026 02:06:59 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>前端如何最简单的接入邮件服务</title>
+      <link>https://www.noraxu.com/4da63e245d9d/</link>
+      <guid>https://www.noraxu.com/4da63e245d9d/</guid>
+      <pubDate>Wed, 14 Jan 2026 01:09:14 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;这里我选择了 &lt;a href=&quot;https://resend.com/&quot;&gt;Resend&lt;/a&gt; &lt;a href=&quot;https://resend.com/&quot;&gt;&lt;code&gt;https://resend.com/&lt;/code&gt;&lt;/a&gt;这个邮件服务，无需自己去想办法和花时间实现各种功能，也无需去维护服务器之类的，直接选择现成的稳定服务，然后专注于产品本身。操作起来也非常简单，如果你有兴趣，接着往下看。&lt;br&gt;你可以按照我都步骤来接入邮件服务。有什么问题评论区告诉我，看到了都会回复。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/4da63e245d9d/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>2025-年度幸福感好物分享</title>
@@ -370,35 +387,6 @@
       
       
       <comments>https://www.noraxu.com/75609faca357/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>PC网站如何实现微信扫码登录</title>
-      <link>https://www.noraxu.com/338a7dc81d45/</link>
-      <guid>https://www.noraxu.com/338a7dc81d45/</guid>
-      <pubDate>Thu, 29 Jun 2023 02:25:36 GMT</pubDate>
-      
-      <description>PC网站如何实现微信扫码登录</description>
-      
-      
-      
-      
-      <category domain="https://www.noraxu.com/categories/uniapp/">uniapp</category>
-      
-      <category domain="https://www.noraxu.com/categories/vue/">vue</category>
-      
-      <category domain="https://www.noraxu.com/categories/eggjs/">eggjs</category>
-      
-      
-      <category domain="https://www.noraxu.com/tags/uniapp/">uniapp</category>
-      
-      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
-      
-      <category domain="https://www.noraxu.com/tags/eggjs/">eggjs</category>
-      
-      
-      <comments>https://www.noraxu.com/338a7dc81d45/#disqus_thread</comments>
       
     </item>
     

@@ -15,8 +15,46 @@
     <atom:link href="https://www.noraxu.com/atom.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Wed, 10 Jun 2026 04:53:15 GMT</pubDate>
+    <pubDate>Wed, 24 Jun 2026 12:37:00 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>2026 年独立开发者技术栈</title>
+      <link>https://www.noraxu.com/7281f059c615/</link>
+      <guid>https://www.noraxu.com/7281f059c615/</guid>
+      <pubDate>Wed, 24 Jun 2026 12:31:11 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;2026 年做独立开发，技术栈的核心不再是“追最新”，而是“把产品尽快做出来并持续迭代”。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      
+      
+      <comments>https://www.noraxu.com/7281f059c615/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>最近买的好东西(1)</title>
+      <link>https://www.noraxu.com/734617fc1361/</link>
+      <guid>https://www.noraxu.com/734617fc1361/</guid>
+      <pubDate>Wed, 24 Jun 2026 11:40:36 GMT</pubDate>
+      
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;今天分享一些好物。也许我分享，正是你的需要。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/%E5%A5%BD%E7%89%A9/">好物</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/%E5%A5%BD%E7%89%A9/">好物</category>
+      
+      
+      <comments>https://www.noraxu.com/734617fc1361/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>你一定要试试这些超棒的开源工具</title>
@@ -355,40 +393,6 @@
       
       
       <comments>https://www.noraxu.com/2663bc10b94f/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>做一个游戏小项目有多简单？</title>
-      <link>https://www.noraxu.com/717f27dc65d0/</link>
-      <guid>https://www.noraxu.com/717f27dc65d0/</guid>
-      <pubDate>Fri, 07 Jul 2023 03:20:48 GMT</pubDate>
-      
-      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;认识一个朋友，学了很多年的 python, 还停留在 helloworld 阶段，每次拿起又放下，是不是很熟悉？每天都在想，我要学编程，我要学编程，但是又不知道从何学起，学了一点又不知道怎么用，这样的循环往复，最后就放弃了。其实任何知识的学习一定是源于内心的真实的喜欢，带给你正向的热情和感动。才会让你一直坚持下去。不管 debugger 多少次，bug 多少次，都不会放弃。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      
-      
-      
-      
-      
-      
-      <comments>https://www.noraxu.com/717f27dc65d0/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>2023年你需要知道的10个有用的CSS工具</title>
-      <link>https://www.noraxu.com/81fc7c0f9e5d/</link>
-      <guid>https://www.noraxu.com/81fc7c0f9e5d/</guid>
-      <pubDate>Wed, 05 Jul 2023 06:30:08 GMT</pubDate>
-      
-      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;优秀的 CSS 工具列表，帮助你提高作为一个 css 开发者的生产力。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      
-      
-      
-      
-      
-      
-      <comments>https://www.noraxu.com/81fc7c0f9e5d/#disqus_thread</comments>
       
     </item>
     

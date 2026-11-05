@@ -7,7 +7,9 @@
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server",
-    "publish": "hexo g && hexo d"
+    "publish": "hexo g && hexo d",
+    "test": "node --test test/kb.test.js",
+    "kb:ask": "node tools/kb-ask.js"
   },
   "hexo": {
     "version": "6.3.0"

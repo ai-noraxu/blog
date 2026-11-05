@@ -1,0 +1,41 @@
+<link rel="stylesheet" href="<%- url_for('/css/kb.css') %>">
+<section class="section kb" id="kb-app" data-index="<%- url_for('/knowledge/index.json') %>" data-site="<%= config.title %>">
+  <div class="container">
+    <h1 class="kb-title">知识库对话</h1>
+    <p class="kb-lead">问这个博客里写过的内容。Agent 会先检索原文，再给出回答和文章链接。不填写模型密钥时，直接摘录原文。</p>
+    <p class="kb-meta" id="kb-meta">正在读取知识库…</p>
+
+    <details class="kb-settings">
+      <summary>接入大模型（可选）</summary>
+      <p>填写兼容 OpenAI Chat Completions 的接口、模型和密钥。密钥只保存在这台浏览器里，页面会直接向该接口发请求。接口需要允许浏览器跨域。</p>
+      <label for="kb-base">接口地址</label>
+      <input id="kb-base" type="url" placeholder="https://api.openai.com/v1" autocomplete="off" spellcheck="false">
+      <label for="kb-model">模型</label>
+      <input id="kb-model" type="text" placeholder="gpt-4o-mini" autocomplete="off" spellcheck="false">
+      <label for="kb-key">API Key</label>
+      <input id="kb-key" type="password" autocomplete="off" spellcheck="false">
+      <div class="kb-setting-actions">
+        <button type="button" id="kb-save">保存</button>
+        <button type="button" id="kb-clear-key">清除</button>
+      </div>
+      <p class="kb-key-state" id="kb-key-state"></p>
+    </details>
+
+    <div class="kb-suggestions" id="kb-suggestions"></div>
+    <div class="kb-log" id="kb-log" role="log" aria-live="polite">
+      <p class="kb-empty" id="kb-empty">从上面的问题开始，或在下面直接输入。</p>
+    </div>
+    <form id="kb-form">
+      <label class="kb-meta" for="kb-input">问题</label>
+      <textarea id="kb-input" rows="3" placeholder="例如：怎么零成本搭建一个博客？"></textarea>
+      <div class="kb-actions">
+        <button type="submit" id="kb-send">发送</button>
+        <button type="button" id="kb-reset">清空对话</button>
+      </div>
+    </form>
+  </div>
+</section>
+<script src="<%- url_for('/js/kb/text.js') %>"></script>
+<script src="<%- url_for('/js/kb/bm25.js') %>"></script>
+<script src="<%- url_for('/js/kb/agent.js') %>"></script>
+<script src="<%- url_for('/js/kb/app.js') %>"></script>

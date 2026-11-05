@@ -1,0 +1,202 @@
+.kb-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.75rem;
+}
+
+.kb-lead,
+.kb-answer,
+.kb-msg {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.kb-lead {
+  margin: 0;
+}
+
+.kb-meta,
+.kb-key-state,
+.kb-who,
+.kb-badge {
+  color: #6b6b6b;
+  font-size: 0.88rem;
+}
+
+.kb-meta {
+  margin: 0.8rem 0 0;
+}
+
+.kb-settings {
+  margin-top: 1.1rem;
+  padding: 0.85rem 1rem 1rem;
+  border: 1px solid #dbdbdb;
+  background: #fff;
+}
+
+.kb-settings summary {
+  cursor: pointer;
+}
+
+.kb-settings p,
+.kb-key-state {
+  margin: 0.7rem 0 0;
+}
+
+.kb-settings label {
+  display: block;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.kb-settings input,
+.kb-form textarea {
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #dbdbdb;
+  border-radius: 0;
+  background: #fff;
+  font: inherit;
+}
+
+.kb-setting-actions,
+.kb-actions,
+.kb-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.kb-setting-actions {
+  margin-top: 0.85rem;
+}
+
+.kb-suggestions {
+  margin-top: 1rem;
+}
+
+.kb-suggestions button,
+.kb-actions button,
+.kb-setting-actions button {
+  border: 1px solid #dbdbdb;
+  background: #fff;
+  color: #363636;
+  padding: 0.4rem 0.75rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+.kb-actions button[type="submit"],
+.kb-setting-actions button[type="button"]:first-child {
+  border-color: #3273dc;
+  background: #3273dc;
+  color: #fff;
+}
+
+.kb button:disabled {
+  cursor: progress;
+  opacity: 0.65;
+}
+
+.kb button:focus-visible,
+.kb textarea:focus-visible,
+.kb input:focus-visible {
+  outline: 2px solid #3273dc;
+  outline-offset: 2px;
+}
+
+.kb-log {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.kb-empty {
+  margin: 0;
+  color: #6b6b6b;
+}
+
+.kb-msg {
+  padding: 0.85rem 1rem;
+}
+
+.kb-msg.is-user {
+  background: #f4f7fb;
+  border-left: 3px solid #3273dc;
+}
+
+.kb-msg.is-assistant {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+}
+
+.kb-msg p {
+  margin: 0.35rem 0 0;
+}
+
+.kb-who {
+  letter-spacing: 0.04em;
+}
+
+.kb-badge {
+  margin-top: 0.35rem;
+}
+
+.kb-badge.is-error {
+  color: #a33b32;
+}
+
+.kb-answer ul,
+.kb-trace ol {
+  margin: 0.4rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.kb-cites {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+}
+
+.kb-cites li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.35rem;
+}
+
+.kb-cites a {
+  color: #3273dc;
+}
+
+.kb-cites span,
+.kb-trace {
+  color: #6b6b6b;
+  font-size: 0.86rem;
+}
+
+.kb-trace {
+  margin-top: 0.75rem;
+}
+
+.kb-form {
+  margin-top: 1rem;
+}
+
+.kb-actions {
+  margin-top: 0.6rem;
+}
+
+@media screen and (max-width: 768px) {
+  .kb-title {
+    font-size: 1.45rem;
+  }
+
+  .kb-cites li {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+}

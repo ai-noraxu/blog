@@ -15,8 +15,33 @@
     <atom:link href="https://www.noraxu.com/atom.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Fri, 09 Oct 2026 11:47:08 GMT</pubDate>
+    <pubDate>Thu, 05 Nov 2026 09:30:00 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>知识库文档对话，Agent 是怎么实现的</title>
+      <link>https://www.noraxu.com/6a1ebb603c41/</link>
+      <guid>https://www.noraxu.com/6a1ebb603c41/</guid>
+      <pubDate>Thu, 05 Nov 2026 09:30:00 GMT</pubDate>
+      
+      <description>把博客文章切成片段，用检索工具做成知识库对话。模型只根据查到的原文回答，并给出文章链接。</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.com/categories/AI/">AI</category>
+      
+      
+      <category domain="https://www.noraxu.com/tags/AI/">AI</category>
+      
+      <category domain="https://www.noraxu.com/tags/Agent/">Agent</category>
+      
+      <category domain="https://www.noraxu.com/tags/%E7%9F%A5%E8%AF%86%E5%BA%93/">知识库</category>
+      
+      
+      <comments>https://www.noraxu.com/6a1ebb603c41/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>Vue 项目怎么做监控 SDK</title>

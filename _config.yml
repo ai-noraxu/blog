@@ -9,7 +9,7 @@ description: ''
 keywords: web, frontend, webpack, vue, javascript, react, uniapp, css
 author: noraxu  
 language: zh-cn
-timezone: ''
+timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -68,6 +68,12 @@ prismjs:
 index_generator:
   path: ''
   per_page: 10
+  order_by: -date
+archive_generator:
+  order_by: -date
+category_generator:
+  order_by: -date
+tag_generator:
   order_by: -date
 
 # Category & Tag

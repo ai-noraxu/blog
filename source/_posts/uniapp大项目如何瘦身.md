@@ -1,4 +1,4 @@
----
+﻿---
 title: uniapp大项目如何瘦身
 sticky: 2
 tags: [uniapp, 小程序, 微信小程序, vue]
@@ -6,6 +6,7 @@ categories:
 - uniapp
 keywords: uniapp, 微信小程序, vue
 description: 微信小程序开发，uniapp开发
+date: 2026-01-07 10:15:51
 ---
 
 前一段时间，接到一个任务，uniapp移动端的应用要在微信小程序上线，看看我们在商店上架的apk应用包30M，这个项目是基于[uniapp](https://uniapp.dcloud.net.cn/#), [uview-ui v1.8.4](https://v1.uviewui.com/)搭建的。

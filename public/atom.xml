@@ -4,15 +4,15 @@
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>戎码一生</title>
-    <link>https://www.noraxu.com/</link>
+    <link>https://www.noraxu.cn/</link>
     
     <image>
-      <url>https://www.noraxu.com/icon.png</url>
+      <url>https://www.noraxu.cn/icon.png</url>
       <title>戎码一生</title>
-      <link>https://www.noraxu.com/</link>
+      <link>https://www.noraxu.cn/</link>
     </image>
     
-    <atom:link href="https://www.noraxu.com/atom.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://www.noraxu.cn/atom.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
     <pubDate>Fri, 09 Oct 2026 11:47:08 GMT</pubDate>
@@ -20,8 +20,8 @@
     
     <item>
       <title>Vue 项目怎么做监控 SDK</title>
-      <link>https://www.noraxu.com/7c40c0fc5fa3/</link>
-      <guid>https://www.noraxu.com/7c40c0fc5fa3/</guid>
+      <link>https://www.noraxu.cn/7c40c0fc5fa3/</link>
+      <guid>https://www.noraxu.cn/7c40c0fc5fa3/</guid>
       <pubDate>Fri, 09 Oct 2026 11:41:00 GMT</pubDate>
       
       <description>线上白屏和卡顿复现不了的时候，与其每次临时加日志，不如把错误、性能、异常收成一个能嵌进 Vue 项目的监控 SDK。</description>
@@ -29,26 +29,26 @@
       
       
       
-      <category domain="https://www.noraxu.com/categories/vue/">vue</category>
+      <category domain="https://www.noraxu.cn/categories/vue/">vue</category>
       
       
-      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
+      <category domain="https://www.noraxu.cn/tags/vue/">vue</category>
       
-      <category domain="https://www.noraxu.com/tags/%E5%89%8D%E7%AB%AF%E7%9B%91%E6%8E%A7/">前端监控</category>
+      <category domain="https://www.noraxu.cn/tags/%E5%89%8D%E7%AB%AF%E7%9B%91%E6%8E%A7/">前端监控</category>
       
-      <category domain="https://www.noraxu.com/tags/sdk/">sdk</category>
+      <category domain="https://www.noraxu.cn/tags/sdk/">sdk</category>
       
-      <category domain="https://www.noraxu.com/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/">性能优化</category>
+      <category domain="https://www.noraxu.cn/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/">性能优化</category>
       
       
-      <comments>https://www.noraxu.com/7c40c0fc5fa3/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/7c40c0fc5fa3/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>2026 年独立开发者技术栈</title>
-      <link>https://www.noraxu.com/7281f059c615/</link>
-      <guid>https://www.noraxu.com/7281f059c615/</guid>
+      <link>https://www.noraxu.cn/7281f059c615/</link>
+      <guid>https://www.noraxu.cn/7281f059c615/</guid>
       <pubDate>Wed, 24 Jun 2026 12:31:11 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;2026 年做独立开发，技术栈的核心不再是“追最新”，而是“把产品尽快做出来并持续迭代”。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -58,14 +58,14 @@
       
       
       
-      <comments>https://www.noraxu.com/7281f059c615/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/7281f059c615/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>最近买的好东西(1)</title>
-      <link>https://www.noraxu.com/734617fc1361/</link>
-      <guid>https://www.noraxu.com/734617fc1361/</guid>
+      <link>https://www.noraxu.cn/734617fc1361/</link>
+      <guid>https://www.noraxu.cn/734617fc1361/</guid>
       <pubDate>Wed, 24 Jun 2026 11:40:36 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;今天分享一些好物。也许我分享，正是你的需要。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -73,20 +73,20 @@
       
       
       
-      <category domain="https://www.noraxu.com/categories/%E5%A5%BD%E7%89%A9/">好物</category>
+      <category domain="https://www.noraxu.cn/categories/%E5%A5%BD%E7%89%A9/">好物</category>
       
       
-      <category domain="https://www.noraxu.com/tags/%E5%A5%BD%E7%89%A9/">好物</category>
+      <category domain="https://www.noraxu.cn/tags/%E5%A5%BD%E7%89%A9/">好物</category>
       
       
-      <comments>https://www.noraxu.com/734617fc1361/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/734617fc1361/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>你一定要试试这些超棒的开源工具</title>
-      <link>https://www.noraxu.com/a4b7e6148e1f/</link>
-      <guid>https://www.noraxu.com/a4b7e6148e1f/</guid>
+      <link>https://www.noraxu.cn/a4b7e6148e1f/</link>
+      <guid>https://www.noraxu.cn/a4b7e6148e1f/</guid>
       <pubDate>Wed, 10 Jun 2026 04:31:31 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;blockquote&gt;
@@ -96,20 +96,20 @@
       
       
       
-      <category domain="https://www.noraxu.com/categories/%E7%BF%BB%E8%AF%91/">翻译</category>
+      <category domain="https://www.noraxu.cn/categories/%E7%BF%BB%E8%AF%91/">翻译</category>
       
       
-      <category domain="https://www.noraxu.com/tags/%E7%BF%BB%E8%AF%91/">翻译</category>
+      <category domain="https://www.noraxu.cn/tags/%E7%BF%BB%E8%AF%91/">翻译</category>
       
       
-      <comments>https://www.noraxu.com/a4b7e6148e1f/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/a4b7e6148e1f/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>前端如何最简单的接入邮件服务</title>
-      <link>https://www.noraxu.com/4da63e245d9d/</link>
-      <guid>https://www.noraxu.com/4da63e245d9d/</guid>
+      <link>https://www.noraxu.cn/4da63e245d9d/</link>
+      <guid>https://www.noraxu.cn/4da63e245d9d/</guid>
       <pubDate>Wed, 14 Jan 2026 01:09:14 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;这里我选择了 &lt;a href=&quot;https://resend.com/&quot;&gt;Resend&lt;/a&gt; &lt;a href=&quot;https://resend.com/&quot;&gt;&lt;code&gt;https://resend.com/&lt;/code&gt;&lt;/a&gt;这个邮件服务，无需自己去想办法和花时间实现各种功能，也无需去维护服务器之类的，直接选择现成的稳定服务，然后专注于产品本身。操作起来也非常简单，如果你有兴趣，接着往下看。&lt;br&gt;你可以按照我都步骤来接入邮件服务。有什么问题评论区告诉我，看到了都会回复。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -119,14 +119,14 @@
       
       
       
-      <comments>https://www.noraxu.com/4da63e245d9d/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/4da63e245d9d/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>2025-年度幸福感好物分享</title>
-      <link>https://www.noraxu.com/0d4db5dbe4ce/</link>
-      <guid>https://www.noraxu.com/0d4db5dbe4ce/</guid>
+      <link>https://www.noraxu.cn/0d4db5dbe4ce/</link>
+      <guid>https://www.noraxu.cn/0d4db5dbe4ce/</guid>
       <pubDate>Wed, 07 Jan 2026 06:20:33 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;2025已经过去，新的一年又开始了，又进入了大家喜闻乐见的回顾与总结阶段，去年我买了哪些哪些产品和好物呢，值得回购的分享给大家:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -136,14 +136,14 @@
       
       
       
-      <comments>https://www.noraxu.com/0d4db5dbe4ce/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/0d4db5dbe4ce/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>用uniapp开发一个新闻小程序</title>
-      <link>https://www.noraxu.com/1d16d5515b69/</link>
-      <guid>https://www.noraxu.com/1d16d5515b69/</guid>
+      <link>https://www.noraxu.cn/1d16d5515b69/</link>
+      <guid>https://www.noraxu.cn/1d16d5515b69/</guid>
       <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
       
       <description>微信小程序开发，uniapp开发</description>
@@ -151,26 +151,26 @@
       
       
       
-      <category domain="https://www.noraxu.com/categories/uniapp/">uniapp</category>
+      <category domain="https://www.noraxu.cn/categories/uniapp/">uniapp</category>
       
       
-      <category domain="https://www.noraxu.com/tags/uniapp/">uniapp</category>
+      <category domain="https://www.noraxu.cn/tags/uniapp/">uniapp</category>
       
-      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
+      <category domain="https://www.noraxu.cn/tags/vue/">vue</category>
       
-      <category domain="https://www.noraxu.com/tags/%E5%B0%8F%E7%A8%8B%E5%BA%8F/">小程序</category>
+      <category domain="https://www.noraxu.cn/tags/%E5%B0%8F%E7%A8%8B%E5%BA%8F/">小程序</category>
       
-      <category domain="https://www.noraxu.com/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
+      <category domain="https://www.noraxu.cn/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
       
       
-      <comments>https://www.noraxu.com/1d16d5515b69/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/1d16d5515b69/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>为什么说数字输入框是最最难用</title>
-      <link>https://www.noraxu.com/c1a4a922dc70/</link>
-      <guid>https://www.noraxu.com/c1a4a922dc70/</guid>
+      <link>https://www.noraxu.cn/c1a4a922dc70/</link>
+      <guid>https://www.noraxu.cn/c1a4a922dc70/</guid>
       <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
       
       <description>数字输入框</description>
@@ -178,20 +178,20 @@
       
       
       
-      <category domain="https://www.noraxu.com/categories/%E7%BF%BB%E8%AF%91/">翻译</category>
+      <category domain="https://www.noraxu.cn/categories/%E7%BF%BB%E8%AF%91/">翻译</category>
       
       
-      <category domain="https://www.noraxu.com/tags/%E7%BF%BB%E8%AF%91/">翻译</category>
+      <category domain="https://www.noraxu.cn/tags/%E7%BF%BB%E8%AF%91/">翻译</category>
       
       
-      <comments>https://www.noraxu.com/c1a4a922dc70/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/c1a4a922dc70/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>uniapp大项目如何瘦身</title>
-      <link>https://www.noraxu.com/2de17add2d4a/</link>
-      <guid>https://www.noraxu.com/2de17add2d4a/</guid>
+      <link>https://www.noraxu.cn/2de17add2d4a/</link>
+      <guid>https://www.noraxu.cn/2de17add2d4a/</guid>
       <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
       
       <description>微信小程序开发，uniapp开发</description>
@@ -199,26 +199,26 @@
       
       
       
-      <category domain="https://www.noraxu.com/categories/uniapp/">uniapp</category>
+      <category domain="https://www.noraxu.cn/categories/uniapp/">uniapp</category>
       
       
-      <category domain="https://www.noraxu.com/tags/uniapp/">uniapp</category>
+      <category domain="https://www.noraxu.cn/tags/uniapp/">uniapp</category>
       
-      <category domain="https://www.noraxu.com/tags/vue/">vue</category>
+      <category domain="https://www.noraxu.cn/tags/vue/">vue</category>
       
-      <category domain="https://www.noraxu.com/tags/%E5%B0%8F%E7%A8%8B%E5%BA%8F/">小程序</category>
+      <category domain="https://www.noraxu.cn/tags/%E5%B0%8F%E7%A8%8B%E5%BA%8F/">小程序</category>
       
-      <category domain="https://www.noraxu.com/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
+      <category domain="https://www.noraxu.cn/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
       
       
-      <comments>https://www.noraxu.com/2de17add2d4a/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/2de17add2d4a/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>纯前端怎么实现网站支付</title>
-      <link>https://www.noraxu.com/38dd21f4184e/</link>
-      <guid>https://www.noraxu.com/38dd21f4184e/</guid>
+      <link>https://www.noraxu.cn/38dd21f4184e/</link>
+      <guid>https://www.noraxu.cn/38dd21f4184e/</guid>
       <pubDate>Tue, 06 Jan 2026 08:18:31 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在纯前端（不使用自有后端服务器）实现完整的支付流程能实现吗？为什么不能真的“只有前端”呢？&lt;br&gt;从技术角度看，由于支付涉及敏感密钥管理和异步状态回调，传统的“全流程”（后端生成预支付订单、验签回调、处理业务逻辑）必须有服务器参与。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -228,14 +228,14 @@
       
       
       
-      <comments>https://www.noraxu.com/38dd21f4184e/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/38dd21f4184e/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>一个AI好东西！</title>
-      <link>https://www.noraxu.com/42b41491f5ed/</link>
-      <guid>https://www.noraxu.com/42b41491f5ed/</guid>
+      <link>https://www.noraxu.cn/42b41491f5ed/</link>
+      <guid>https://www.noraxu.cn/42b41491f5ed/</guid>
       <pubDate>Thu, 18 Dec 2025 07:55:15 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Eye2.ai 是一个免费的 AI 聚合器工具，帮助用户通过比较多个领先语言模型的回答来减少 AI 幻觉，提高输出可靠性。 它由 Tomedes 公司开发，用户只需输入一次提示，即可同时查看多个模型的响应&lt;br&gt;如果几个人工智能给出了相同的答案，那么这个答案很可能是可靠的。而如果它们的答案各不相同，你就能获得一些你可能从未想过的新思路。&lt;br&gt;简而言之，您既不浪费时间，也不浪费金钱，通过并排比较还能获得更明智的答案。简单、免费、超级实用。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -245,14 +245,14 @@
       
       
       
-      <comments>https://www.noraxu.com/42b41491f5ed/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/42b41491f5ed/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>关于独立开发者</title>
-      <link>https://www.noraxu.com/8b5a3054d742/</link>
-      <guid>https://www.noraxu.com/8b5a3054d742/</guid>
+      <link>https://www.noraxu.cn/8b5a3054d742/</link>
+      <guid>https://www.noraxu.cn/8b5a3054d742/</guid>
       <pubDate>Thu, 04 Dec 2025 03:14:14 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;最近身边发生两个独立开发者的案例，一个朋友是跟我说，裁员了回老家单干，此前一直是上海全职资深前端，问题在于独立开发能否养活他的2个娃，生存是个实际的问题; 另外一个朋友他做起了自媒体, 一边全职开发，一边运营自媒体, 目前没有赚到什么钱，但是偶尔补贴家用还是可以的; 当年说改变世界梦想做一款好产品的少年不再为了情怀坚持了，为了生活去做独立开发. 不管是什么原因，只要你想清楚了，就去做。其实独立开发一款软件并不难，难的是要有商业思维，有运营一款产品的能力，有创业者的心态，有归零的勇气。具备了产品、运营、设计研发、销售推广、客服等这些能力，不管你参与创业或者是在大公司打工，相信都会做出一番成就的&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -262,14 +262,14 @@
       
       
       
-      <comments>https://www.noraxu.com/8b5a3054d742/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/8b5a3054d742/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>访问 Gemini 被拒？我的解决方案是</title>
-      <link>https://www.noraxu.com/416f0c98f346/</link>
-      <guid>https://www.noraxu.com/416f0c98f346/</guid>
+      <link>https://www.noraxu.cn/416f0c98f346/</link>
+      <guid>https://www.noraxu.cn/416f0c98f346/</guid>
       <pubDate>Fri, 28 Nov 2025 07:49:34 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Google Gemini 3 Pro 发布后，我兴冲冲的打开了它的网页，结果【Gemini 目前不支持你所在的地区。敬请期待！】。不甘心的我尝试了很多种办法。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -279,14 +279,14 @@
       
       
       
-      <comments>https://www.noraxu.com/416f0c98f346/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/416f0c98f346/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>2025年我每天都会访问的几个网站</title>
-      <link>https://www.noraxu.com/3f50a9cf29a4/</link>
-      <guid>https://www.noraxu.com/3f50a9cf29a4/</guid>
+      <link>https://www.noraxu.cn/3f50a9cf29a4/</link>
+      <guid>https://www.noraxu.cn/3f50a9cf29a4/</guid>
       <pubDate>Thu, 13 Nov 2025 06:23:10 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在这个信息过载的时代，我们面临的问题是信息太多，信息本身是廉价的，甚至免费的，但我们的时间和注意力是极其昂贵的，从而导致我们信息来源太复杂，我们对事情的观点千差万别，都觉得自己想法是对的。&lt;br&gt;跟小伙伴聊着聊着，突然她说一句【我们不在同一片海域冲浪】深深触动了我，决定分享下，日常都在哪些网站逗留？&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -296,14 +296,14 @@
       
       
       
-      <comments>https://www.noraxu.com/3f50a9cf29a4/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/3f50a9cf29a4/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>作为前端开发人员如何使用 ChatGPT</title>
-      <link>https://www.noraxu.com/2d80e1e1467f/</link>
-      <guid>https://www.noraxu.com/2d80e1e1467f/</guid>
+      <link>https://www.noraxu.cn/2d80e1e1467f/</link>
+      <guid>https://www.noraxu.cn/2d80e1e1467f/</guid>
       <pubDate>Sat, 17 Aug 2024 05:44:38 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;h3 id=&quot;ChatGPT使用地址&quot;&gt;&lt;a href=&quot;#ChatGPT使用地址&quot; class=&quot;headerlink&quot; title=&quot;ChatGPT使用地址&quot;&gt;&lt;/a&gt;ChatGPT使用地址&lt;/h3&gt;&lt;p&gt;ChatGPT免费使用入口，免费共享的GPT4镜像，如图所示选择一个账号，点击 “链接” ，设置一个6位以上的密码，就可以进入使用了&lt;/p&gt;
@@ -316,14 +316,14 @@
       
       
       
-      <comments>https://www.noraxu.com/2d80e1e1467f/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/2d80e1e1467f/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>好用的AI工具</title>
-      <link>https://www.noraxu.com/a4078877d414/</link>
-      <guid>https://www.noraxu.com/a4078877d414/</guid>
+      <link>https://www.noraxu.cn/a4078877d414/</link>
+      <guid>https://www.noraxu.cn/a4078877d414/</guid>
       <pubDate>Sun, 25 Feb 2024 02:36:59 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;我之前分享了很多关于chatgpt的文章，我发现，越来越多的人关注这些信息，也越来越焦虑，担心着人类将被 AI 取代，人工智能可以更好地处理重复性、低效率的工作，从而让人类释放出更多的时间和精力去从事更有创造性、思维性的工作。还会带来更多新的问题，就像农业时代虽然增加了食物，让大多数人过得比原始社会更好，但仍然远非理想中的美丽天堂。&lt;br&gt;作为一名平凡的人类，跟紧时代的潮流，学习加以使用更为重要。你可能不需要理解其中复杂的内核，能提高你的个人生产力就很好了。&lt;br&gt;下面是一些好用的工具，希望能减轻你的焦虑。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -333,14 +333,14 @@
       
       
       
-      <comments>https://www.noraxu.com/a4078877d414/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/a4078877d414/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>如何开发一个谷歌浏览器插件工具</title>
-      <link>https://www.noraxu.com/077811e5a74e/</link>
-      <guid>https://www.noraxu.com/077811e5a74e/</guid>
+      <link>https://www.noraxu.cn/077811e5a74e/</link>
+      <guid>https://www.noraxu.cn/077811e5a74e/</guid>
       <pubDate>Sun, 28 Jan 2024 07:23:05 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Chrome 是前端开发者日常使用的浏览器：拥有出色的性能、实用的开发工具和丰富的扩展。&lt;br&gt;我相信你也安装过很多优秀的插件，比如 adblock,Google 文档等，也有许多优秀的前端开发者参与开发插件，并带来了可观的收入。&lt;br&gt;在本文中，我将基于 TypeScript 模板一步一步创建 Chrome 扩展程序，告诉你 chrome 插件开发和普通网页开发有什么区别&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -350,14 +350,14 @@
       
       
       
-      <comments>https://www.noraxu.com/077811e5a74e/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/077811e5a74e/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>如何优化你的博客SEO来获取流量</title>
-      <link>https://www.noraxu.com/00f512f64112/</link>
-      <guid>https://www.noraxu.com/00f512f64112/</guid>
+      <link>https://www.noraxu.cn/00f512f64112/</link>
+      <guid>https://www.noraxu.cn/00f512f64112/</guid>
       <pubDate>Sat, 20 Jan 2024 07:45:20 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在如今火爆的短视频时代，我依旧相信文字的力量。直接有效，传达文字的力量直击人心。&lt;br&gt;很多技术人都拥有自己的博客，或记录，或贴广告赚银子，都需要足够的流量。&lt;br&gt;省流：在本文中，我们将讨论一些基于 next.js 关键的 seo 技术实操，帮助你优化网站的 SEO，从而吸引更多的读者，并扩大网站的影响力和公众力。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -367,14 +367,14 @@
       
       
       
-      <comments>https://www.noraxu.com/00f512f64112/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/00f512f64112/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>好玩有趣的HTML标签</title>
-      <link>https://www.noraxu.com/91c73277218b/</link>
-      <guid>https://www.noraxu.com/91c73277218b/</guid>
+      <link>https://www.noraxu.cn/91c73277218b/</link>
+      <guid>https://www.noraxu.cn/91c73277218b/</guid>
       <pubDate>Wed, 09 Aug 2023 02:38:23 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;我发现很多前端开发工程师会自己基于成熟的 ui 库开封装一些组件，而不是使用原始的 HTML。希望本文能为你的项目带来些新思路。&lt;/p&gt;
@@ -385,14 +385,14 @@
       
       
       
-      <comments>https://www.noraxu.com/91c73277218b/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/91c73277218b/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>React18 | useTransition</title>
-      <link>https://www.noraxu.com/c89b26425a28/</link>
-      <guid>https://www.noraxu.com/c89b26425a28/</guid>
+      <link>https://www.noraxu.cn/c89b26425a28/</link>
+      <guid>https://www.noraxu.cn/c89b26425a28/</guid>
       <pubDate>Thu, 27 Jul 2023 06:50:41 GMT</pubDate>
       
       <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;React18 所做的最有趣的实现是并发性，我们可以优先考虑某些状态而不是其他状态，以便我们可以保持网站的整体用户体验响应。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
@@ -402,7 +402,7 @@
       
       
       
-      <comments>https://www.noraxu.com/c89b26425a28/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/c89b26425a28/#disqus_thread</comments>
       
     </item>
     

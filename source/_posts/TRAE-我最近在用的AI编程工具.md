@@ -16,10 +16,6 @@ description: 分享一下我最近使用的 AI 编程工具 TRAE 的真实体验
 
 <!-- more -->
 
-### 推广链接
-
-我在用 TRAE AI 编程工具，搞定各类任务，通过我的分享链接注册并登录桌面端，新用户一次性获得 2,500 积分！ `https://www.trae.cn/events/code-fission/T6WDCWNTC7PT?utm_source=copy_link&utm_medium=code_fission`
-
 ### TRAE 是什么
 
 TRAE 的定位很清晰，叫自己 "The Real AI Engineer"。它不是那种简单的代码补全插件，而是把 AI 深度集成到了整个 IDE 里面。用下来的感觉是，它更像是一个能跟你一起干活的 AI 搭档，而不是一个只会补全代码的助手。
@@ -108,3 +104,7 @@ TRAE 支持 100+ 编程语言，Python、Go、JavaScript/TypeScript、Java、Rus
 当然，工具只是工具，最重要的还是你自己的编程能力。AI 是来帮你的，不是来替你的。
 
 > 官网：https://www.trae.cn
+
+### 推广链接
+
+我在用 TRAE AI 编程工具，搞定各类任务，通过我的分享链接注册并登录桌面端，新用户一次性获得 2,500 积分！ `https://www.trae.cn/events/code-fission/T6WDCWNTC7PT?utm_source=copy_link&utm_medium=code_fission`

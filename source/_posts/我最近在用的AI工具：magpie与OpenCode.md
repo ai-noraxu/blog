@@ -39,11 +39,13 @@ magpie 是 yetone（ayangOS 主题的作者）的开源项目，2026 年 9 月�
 
 ### FreeLLMAPI：统一 LLM 路由
 
-> 模型这么多，用哪个？交给路由来决定。
+> 模型这么多，用哪个？交给路由来决定。GitHub 60k+ stars，MIT 开源。
+
+> https://github.com/tashfeenahmed/freellmapi
 
 ![](2.png)
 
-FreeLLMAPI 是一个统一的大模型路由器。它把一组模型（Gemini 3.5/3.6/3.7 Flash 系列）聚合到统一入口后面，每月 96M 词元额度，用量进度实时可见。
+FreeLLMAPI 是一个统一的大模型路由器（Unified LLM Router），2026 年 4 月开源，半年多积累了 60k stars。项目聚合了 80 多家免费 LLM 提供商、上千个免费模型端点，全部收拢到一个 OpenAI 兼容的 /v1 接口后面。我自己的路由组里配的是 Gemini 3.5/3.6/3.7 Flash 系列，每月 96M 词元额度，用量进度实时可见。
 
 核心能力是智能路由。默认的"均衡"模式按可靠性 50%、速度 25%、智能 25% 的权重自动选择模型，评分随实时流量动态更新。
 

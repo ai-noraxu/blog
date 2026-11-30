@@ -6,4 +6,4 @@ node_modules/
 _multiconfig.yml
 .history
 .uploads/
-fnynb-monitor/
+fnynb-monitor/config.json

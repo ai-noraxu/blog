@@ -18,9 +18,13 @@ description: 分享我最近在用的 AI 工具流：额度管理神器 magpie�
 
 ### magpie：额度管家
 
-> 一个面板，看清所有 AI 服务的额度。
+> 一个面板，看清所有 AI 服务的额度。GitHub 43k+ stars，MIT 开源。
+
+> https://github.com/yetone/magpie
 
 ![](1.png)
+
+这项目 2026 年 9 月才建仓，两个多月就冲到 43k stars，涨得比我的发际线退得还快。开源、免费、Go 写的，macOS、Windows、Linux 都支持。
 
 以前查额度要挨个登录官网，现在打开 magpie，ChatGPT、Cursor、WorkBuddy、Trae CN 剩多少、什么时候重置、签没签到，全都摆在明面上。
 
@@ -55,11 +59,15 @@ description: 分享我最近在用的 AI 工具流：额度管理神器 magpie�
 
 ### OpenCode：免费额度真的香
 
-> 花费 0 元。
+> 花费 0 元。GitHub 230k+ stars，开源 coding agent 顶流。
+
+> https://github.com/anomalyco/opencode
 
 ![](3.png)
 
 之前写 TRAE 那篇提过 OpenCode，Agent 编排能力强。这次单独夸下它的免费额度。
+
+先说数据：GitHub 23 万 stars、1000+ 贡献者、官方说每月 2200 万开发者在用。开源 coding agent 里它就是最火的那个，没有之一。MIT 协议，TypeScript 写的，放心用。
 
 模型设置里开启 "OpenCode Free" 提供商，直接多出一大波免费模型：DeepSeek V4.1 Flash、Nemotron 3.5 系列、各种轻量 Flash 变体，全部免费、全部可用。
 

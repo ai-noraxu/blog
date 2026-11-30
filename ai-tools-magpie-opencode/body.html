@@ -1,0 +1,92 @@
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">AI 服务用得多了，管理成本也跟着上来了。我手头有 ChatGPT、Cursor、Trae、OpenCode 等一堆服务，每家都有自己的免费额度、签到规则和重置周期。比较影响体验的场景是：写着代码额度用完了，需要切账号、重新登录，流程走完，思路也断了。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">最近调整了一套工具流：<strong>magpie 管额度、FreeLLMAPI 做统一路由、OpenCode 补充免费模型</strong>。用了一个多月，整体效率提升明显，分享给大家。</p>
+
+<p style="text-align:center;font-size:46px;font-weight:900;color:#1a1a1a;letter-spacing:3px;line-height:1;margin:48px 0 0;">01</p>
+<p style="text-align:center;font-size:20px;font-weight:bold;color:#333;margin:12px 0 24px;">magpie：AI 服务的额度管理</p>
+
+<p style="background:#f5f7fa;border-left:3px solid #2b6cb0;border-radius:4px;padding:12px 16px;margin:0 0 6px;font-size:14px;color:#4a5568;line-height:1.7;">一个面板，看清所有 AI 服务的额度。GitHub 43k+ stars，MIT 开源。</p>
+<p style="font-size:13px;color:#576b95;line-height:1.6;margin:0 0 16px;">GitHub：https://github.com/yetone/magpie</p>
+
+<img src="https://noraxu.cn/61f981d01cb2/1.png" style="width:100%;border-radius:6px;margin:6px 0 20px;display:block;" />
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">magpie 是 yetone（ayangOS 主题的作者）的开源项目，2026 年 9 月建仓，两个多月就积累了 43k stars，社区活跃度相当高。Go 编写，macOS、Windows、Linux 全平台支持。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">以前查额度要挨个登录官网，现在打开 magpie 的用量概览，ChatGPT、Cursor、WorkBuddy、Trae CN 各服务的剩余额度、重置周期、签到状态一目了然。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 12px;">几个我日常依赖的功能：</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;"><strong style="color:#1a5fb4;">额度监控</strong>：每个服务的剩余额度和重置倒计时都有。比如 Cursor 显示"8 天后重置"，我就能提前规划这几天的用量</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;"><strong style="color:#1a5fb4;">自动签到</strong>：WorkBuddy 这类签到送积分的服务，magpie 会自动完成，积分不会漏领</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;"><strong style="color:#1a5fb4;">多账号自动切换</strong>：额度用完自动切到下一个账号，"优先用积分再换账号"这类策略都可以配置，对手头有多账号的用户来说很实用</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;"><strong style="color:#1a5fb4;">本地网关</strong>：本地启动一个网关（127.0.0.1:3425），各客户端统一接入，背后的账号切换对使用侧完全透明</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">定位很清晰：<strong>多服务的额度中枢</strong>。</p>
+
+<p style="text-align:center;font-size:46px;font-weight:900;color:#1a1a1a;letter-spacing:3px;line-height:1;margin:48px 0 0;">02</p>
+<p style="text-align:center;font-size:20px;font-weight:bold;color:#333;margin:12px 0 24px;">FreeLLMAPI：统一 LLM 路由</p>
+
+<p style="background:#f5f7fa;border-left:3px solid #2b6cb0;border-radius:4px;padding:12px 16px;margin:0 0 6px;font-size:14px;color:#4a5568;line-height:1.7;">模型这么多，用哪个？交给路由来决定。GitHub 60k+ stars，MIT 开源。</p>
+<p style="font-size:13px;color:#576b95;line-height:1.6;margin:0 0 16px;">GitHub：https://github.com/tashfeenahmed/freellmapi</p>
+
+<img src="https://noraxu.cn/61f981d01cb2/2.png" style="width:100%;border-radius:6px;margin:6px 0 20px;display:block;" />
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">FreeLLMAPI 是一个统一的大模型路由器（Unified LLM Router），2026 年 4 月开源，半年多积累了 60k stars。项目聚合了 80 多家免费 LLM 提供商、上千个免费模型端点，全部收拢到一个 OpenAI 兼容的 /v1 接口后面。我自己的路由组里配的是 Gemini 3.5/3.6/3.7 Flash 系列，每月 96M 词元额度，用量进度实时可见。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">核心能力是智能路由。默认的"均衡"模式按<strong>可靠性 50%、速度 25%、智能 25%</strong>的权重自动选择模型，评分随实时流量动态更新。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 12px;">我日常主要用三种策略：</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;">平时写代码 → <strong>均衡</strong>，无需干预</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;">架构设计、复杂逻辑 → <strong>最智能</strong></p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">补全等低延迟场景 → <strong>最快</strong></p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">细节配置考虑得比较周全：模型连续出错会自动冷却降权（最长 24 小时）；18:00–06:00 高峰时段自动调整路由；"探索未知模型"可以自动评估新接入模型的可靠性；关键任务还能设置最低可靠性门槛兜底。跑长任务开"最稳定"，中途几乎不掉链子。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">整体上，它承担了模型池前面的调度角色：<strong>使用侧只提需求，选型交给路由</strong>。</p>
+
+<p style="text-align:center;font-size:46px;font-weight:900;color:#1a1a1a;letter-spacing:3px;line-height:1;margin:48px 0 0;">03</p>
+<p style="text-align:center;font-size:20px;font-weight:bold;color:#333;margin:12px 0 24px;">OpenCode：免费模型额度</p>
+
+<p style="background:#f5f7fa;border-left:3px solid #2b6cb0;border-radius:4px;padding:12px 16px;margin:0 0 6px;font-size:14px;color:#4a5568;line-height:1.7;">花费 0 元。GitHub 230k+ stars，开源 coding agent 里的头部项目。</p>
+<p style="font-size:13px;color:#576b95;line-height:1.6;margin:0 0 16px;">GitHub：https://github.com/anomalyco/opencode</p>
+
+<img src="https://noraxu.cn/61f981d01cb2/3.png" style="width:100%;border-radius:6px;margin:6px 0 20px;display:block;" />
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">之前写 TRAE 那篇文章时提过 OpenCode，它的 Agent 编排能力比较强。这次想单独说说它的免费额度。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">先看数据：GitHub 23 万 stars、1000+ 贡献者，官方口径是每月超过 2200 万开发者在用，是目前开源 coding agent 中热度最高的项目。MIT 协议，TypeScript 编写。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">在模型设置里开启 "OpenCode Free" 提供商后，会多出一批免费模型：DeepSeek V4.1 Flash、Nemotron 3.5 系列，以及各类轻量 Flash 变体，全部免费可用。日常写代码、改 bug、生成注释这类任务，这些模型完全可以胜任。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 12px;">我的分流方式：</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;">重度任务（架构设计、复杂逻辑）→ 主力付费模型</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">轻度任务（补全、注释、问答）→ 免费模型</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">这样分流之后，主力模型的额度消耗下降了不少，长期算下来能省一笔可观的费用。</p>
+
+<p style="text-align:center;font-size:46px;font-weight:900;color:#1a1a1a;letter-spacing:3px;line-height:1;margin:48px 0 0;">04</p>
+<p style="text-align:center;font-size:20px;font-weight:bold;color:#333;margin:12px 0 24px;">我现在的工具流</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 12px;">三个工具串起来，日常工作流是这样的：</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;"><strong style="color:#1a5fb4;">1.</strong>&nbsp; magpie 常驻后台，管理所有服务的额度和签到</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;"><strong style="color:#1a5fb4;">2.</strong>&nbsp; 客户端统一接入本地网关，FreeLLMAPI 负责模型选择</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 10px;"><strong style="color:#1a5fb4;">3.</strong>&nbsp; 轻度任务自动路由到免费模型，重度任务走主力模型</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;"><strong style="color:#1a5fb4;">4.</strong>&nbsp; 额度临近耗尽时自动切换账号，全程无感</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">最直观的变化：<strong style="color:#1a5fb4;">以前是我在适配各种 AI 工具，现在是这套工具流在替我处理这些琐事。</strong></p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 18px;">AI 工具百花齐放的阶段，把免费额度用足、把账号管理好、把路由配置合理，省下的是实际成本，更是大量切换工具的碎片时间。当然，工具始终是手段，核心还是把时间花在真正创造价值的事情上。</p>
+
+<p style="font-size:15px;color:#333;line-height:1.9;letter-spacing:0.3px;text-align:justify;margin:0 0 8px;">如果你也有好用的 AI 工具或使用技巧，欢迎评论区交流。</p>

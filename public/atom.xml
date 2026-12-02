@@ -15,8 +15,77 @@
     <atom:link href="https://www.noraxu.cn/atom.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Fri, 09 Oct 2026 11:47:08 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 03:10:56 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>我最近在用的 AI 工具：magpie 与 OpenCode</title>
+      <link>https://www.noraxu.cn/61f981d01cb2/</link>
+      <guid>https://www.noraxu.cn/61f981d01cb2/</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
+      
+      <description>分享我最近在用的 AI 工具流：额度管理工具 magpie、统一 LLM 路由 FreeLLMAPI 和 OpenCode 的免费模型额度</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.cn/categories/AI/">AI</category>
+      
+      <category domain="https://www.noraxu.cn/categories/%E5%B7%A5%E5%85%B7/">工具</category>
+      
+      
+      <category domain="https://www.noraxu.cn/tags/AI/">AI</category>
+      
+      
+      <comments>https://www.noraxu.cn/61f981d01cb2/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>2026 前端热点盘点：AI 编程、框架新版本与架构趋势</title>
+      <link>https://www.noraxu.cn/b3aa69e981c9/</link>
+      <guid>https://www.noraxu.cn/b3aa69e981c9/</guid>
+      <pubDate>Thu, 19 Nov 2026 07:00:00 GMT</pubDate>
+      
+      <description>盘点 2026 年前端领域的热点：从 Vibe Coding 到 Spec Coding、React 19.3、Vue 3.6 Vapor、Signals 响应式、服务端组件回归</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.cn/categories/%E5%89%8D%E7%AB%AF/">前端</category>
+      
+      <category domain="https://www.noraxu.cn/categories/%E8%B6%8B%E5%8A%BF/">趋势</category>
+      
+      
+      <category domain="https://www.noraxu.cn/tags/%E5%89%8D%E7%AB%AF/">前端</category>
+      
+      
+      <comments>https://www.noraxu.cn/b3aa69e981c9/#disqus_thread</comments>
+      
+    </item>
+    
+    <item>
+      <title>TRAE —— 我最近在用的 AI 编程工具</title>
+      <link>https://www.noraxu.cn/4e05ea59fcb1/</link>
+      <guid>https://www.noraxu.cn/4e05ea59fcb1/</guid>
+      <pubDate>Thu, 19 Nov 2026 02:00:00 GMT</pubDate>
+      
+      <description>分享一下我最近使用的 AI 编程工具 TRAE 的真实体验</description>
+      
+      
+      
+      
+      <category domain="https://www.noraxu.cn/categories/AI/">AI</category>
+      
+      <category domain="https://www.noraxu.cn/categories/%E5%B7%A5%E5%85%B7/">工具</category>
+      
+      
+      <category domain="https://www.noraxu.cn/tags/AI/">AI</category>
+      
+      
+      <comments>https://www.noraxu.cn/4e05ea59fcb1/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>Vue 项目怎么做监控 SDK</title>
@@ -141,10 +210,10 @@
     </item>
     
     <item>
-      <title>用uniapp开发一个新闻小程序</title>
-      <link>https://www.noraxu.cn/1d16d5515b69/</link>
-      <guid>https://www.noraxu.cn/1d16d5515b69/</guid>
-      <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
+      <title>uniapp大项目如何瘦身</title>
+      <link>https://www.noraxu.cn/2d47994e5e85/</link>
+      <guid>https://www.noraxu.cn/2d47994e5e85/</guid>
+      <pubDate>Wed, 07 Jan 2026 02:15:51 GMT</pubDate>
       
       <description>微信小程序开发，uniapp开发</description>
       
@@ -163,15 +232,15 @@
       <category domain="https://www.noraxu.cn/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
       
       
-      <comments>https://www.noraxu.cn/1d16d5515b69/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/2d47994e5e85/#disqus_thread</comments>
       
     </item>
     
     <item>
       <title>为什么说数字输入框是最最难用</title>
-      <link>https://www.noraxu.cn/c1a4a922dc70/</link>
-      <guid>https://www.noraxu.cn/c1a4a922dc70/</guid>
-      <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
+      <link>https://www.noraxu.cn/5da2d985e145/</link>
+      <guid>https://www.noraxu.cn/5da2d985e145/</guid>
+      <pubDate>Wed, 07 Jan 2026 02:15:51 GMT</pubDate>
       
       <description>数字输入框</description>
       
@@ -184,15 +253,15 @@
       <category domain="https://www.noraxu.cn/tags/%E7%BF%BB%E8%AF%91/">翻译</category>
       
       
-      <comments>https://www.noraxu.cn/c1a4a922dc70/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/5da2d985e145/#disqus_thread</comments>
       
     </item>
     
     <item>
-      <title>uniapp大项目如何瘦身</title>
-      <link>https://www.noraxu.cn/2de17add2d4a/</link>
-      <guid>https://www.noraxu.cn/2de17add2d4a/</guid>
-      <pubDate>Wed, 07 Jan 2026 05:42:05 GMT</pubDate>
+      <title>用uniapp开发一个新闻小程序</title>
+      <link>https://www.noraxu.cn/ac9c66c8a49b/</link>
+      <guid>https://www.noraxu.cn/ac9c66c8a49b/</guid>
+      <pubDate>Wed, 07 Jan 2026 02:15:51 GMT</pubDate>
       
       <description>微信小程序开发，uniapp开发</description>
       
@@ -211,7 +280,7 @@
       <category domain="https://www.noraxu.cn/tags/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F/">微信小程序</category>
       
       
-      <comments>https://www.noraxu.cn/2de17add2d4a/#disqus_thread</comments>
+      <comments>https://www.noraxu.cn/ac9c66c8a49b/#disqus_thread</comments>
       
     </item>
     
@@ -351,58 +420,6 @@
       
       
       <comments>https://www.noraxu.cn/077811e5a74e/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>如何优化你的博客SEO来获取流量</title>
-      <link>https://www.noraxu.cn/00f512f64112/</link>
-      <guid>https://www.noraxu.cn/00f512f64112/</guid>
-      <pubDate>Sat, 20 Jan 2024 07:45:20 GMT</pubDate>
-      
-      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;在如今火爆的短视频时代，我依旧相信文字的力量。直接有效，传达文字的力量直击人心。&lt;br&gt;很多技术人都拥有自己的博客，或记录，或贴广告赚银子，都需要足够的流量。&lt;br&gt;省流：在本文中，我们将讨论一些基于 next.js 关键的 seo 技术实操，帮助你优化网站的 SEO，从而吸引更多的读者，并扩大网站的影响力和公众力。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      
-      
-      
-      
-      
-      
-      <comments>https://www.noraxu.cn/00f512f64112/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>好玩有趣的HTML标签</title>
-      <link>https://www.noraxu.cn/91c73277218b/</link>
-      <guid>https://www.noraxu.cn/91c73277218b/</guid>
-      <pubDate>Wed, 09 Aug 2023 02:38:23 GMT</pubDate>
-      
-      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;我发现很多前端开发工程师会自己基于成熟的 ui 库开封装一些组件，而不是使用原始的 HTML。希望本文能为你的项目带来些新思路。&lt;/p&gt;
-&lt;p&gt;下面列举些 9 个有趣的 HTML 标签和属性，也希望你来补充些，请留言告诉我。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      
-      
-      
-      
-      
-      
-      <comments>https://www.noraxu.cn/91c73277218b/#disqus_thread</comments>
-      
-    </item>
-    
-    <item>
-      <title>React18 | useTransition</title>
-      <link>https://www.noraxu.cn/c89b26425a28/</link>
-      <guid>https://www.noraxu.cn/c89b26425a28/</guid>
-      <pubDate>Thu, 27 Jul 2023 06:50:41 GMT</pubDate>
-      
-      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;React18 所做的最有趣的实现是并发性，我们可以优先考虑某些状态而不是其他状态，以便我们可以保持网站的整体用户体验响应。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</description>
-      
-      
-      
-      
-      
-      
-      <comments>https://www.noraxu.cn/c89b26425a28/#disqus_thread</comments>
       
     </item>
     

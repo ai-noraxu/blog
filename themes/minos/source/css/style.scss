@@ -761,6 +761,66 @@ img.vimg{
   }
 }
 
-#donate .gallery-item {
-  max-width: 200px;
+#donate.donate-section {
+  margin-top: 60px;
+  padding-top: 32px;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+
+  .donate-message {
+    margin-bottom: 24px;
+    color: #666;
+    font-size: 15px;
+  }
+
+  .donate-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .donate-card {
+    flex: 0 0 auto;
+    width: 190px;
+    margin: 0;
+    padding: 10px 10px 0;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    figcaption {
+      padding: 10px 0 12px;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .donate-cards {
+      gap: 14px;
+    }
+
+    .donate-card {
+      width: calc(50% - 7px);
+      max-width: 160px;
+    }
+  }
 }

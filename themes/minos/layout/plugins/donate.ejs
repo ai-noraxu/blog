@@ -1,22 +1,28 @@
 <% if (!index && has_config('donate') && get_config('donate') === true
 && url_for(page.path) !== '/all/index.html' && url_for(page.path) !== '/about/index.html' && url_for(page.path) !== '/link/index.html' ) { %>
-  <div id="donate" style="text-align:center; margin-top: 60px;">
-    <%- get_config('donate_message') %> 
-    <br/>
-    <div class="gallery-item" style="display:inline-block; vertical-align:top; margin:10px 20px;">
-      <img src="<%- url_for(get_config('donate_wx_img')) %>" alt="微信赞赏" width="180">
-      <div style="margin-top:8px;">微信赞赏</div>
-    </div>
-    <% if (get_config('donate_alipay_img')) { %>
-      <div class="gallery-item" style="display:inline-block; vertical-align:top; margin:10px 20px;">
-        <img src="<%- url_for(get_config('donate_alipay_img')) %>" alt="支付宝赞赏" width="180">
-        <div style="margin-top:8px;">支付宝赞赏</div>
-      </div>
+  <section id="donate" class="donate-section">
+    <% if (get_config('donate_message')) { %>
+      <p class="donate-message"><%- get_config('donate_message') %></p>
     <% } %>
-    <div class="gallery-item" style="display:inline-block; vertical-align:top; margin:10px 20px;">
-      <img src="<%- url_for(get_config('focus_wx_img')) %>" alt="微信公众号" width="180">
-      <div style="margin-top:8px;">关注公众号</div>
+    <div class="donate-cards">
+      <% if (get_config('donate_wx_img')) { %>
+        <figure class="donate-card">
+          <img src="<%- url_for(get_config('donate_wx_img')) %>" alt="微信赞赏码" class="not-gallery-item" width="180" height="180" loading="lazy">
+          <figcaption>微信赞赏</figcaption>
+        </figure>
+      <% } %>
+      <% if (get_config('donate_alipay_img')) { %>
+        <figure class="donate-card">
+          <img src="<%- url_for(get_config('donate_alipay_img')) %>" alt="支付宝收款码" class="not-gallery-item" width="180" height="180" loading="lazy">
+          <figcaption>支付宝收款</figcaption>
+        </figure>
+      <% } %>
+      <% if (get_config('focus_wx_img')) { %>
+        <figure class="donate-card">
+          <img src="<%- url_for(get_config('focus_wx_img')) %>" alt="微信公众号二维码" class="not-gallery-item" width="180" height="180" loading="lazy">
+          <figcaption>关注公众号</figcaption>
+        </figure>
+      <% } %>
     </div>
-  </div>
-
+  </section>
 <% } %>

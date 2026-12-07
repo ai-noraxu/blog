@@ -93,7 +93,7 @@ navbar_links:
 
 
 #是否开启打赏
-donate: true
+donate: false
 #打赏文案
 donate_message: 欣赏此文？求鼓励，求支持！
 donate_wx_img: https://pic.imgdb.cn/item/637ae52916f2c2beb1b48bbb.jpg

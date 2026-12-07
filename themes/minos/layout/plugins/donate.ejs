@@ -3,10 +3,20 @@
   <div id="donate" style="text-align:center; margin-top: 60px;">
     <%- get_config('donate_message') %> 
     <br/>
-    <img src="<%- url_for(get_config('donate_wx_img')) %>" alt="" width="180" style="margin-right: 40px;">
-    <img src="<%- url_for(get_config('focus_wx_img')) %>" alt="" width="180">
+    <div class="gallery-item" style="display:inline-block; vertical-align:top; margin:10px 20px;">
+      <img src="<%- url_for(get_config('donate_wx_img')) %>" alt="微信赞赏" width="180">
+      <div style="margin-top:8px;">微信赞赏</div>
+    </div>
+    <% if (get_config('donate_alipay_img')) { %>
+      <div class="gallery-item" style="display:inline-block; vertical-align:top; margin:10px 20px;">
+        <img src="<%- url_for(get_config('donate_alipay_img')) %>" alt="支付宝赞赏" width="180">
+        <div style="margin-top:8px;">支付宝赞赏</div>
+      </div>
+    <% } %>
+    <div class="gallery-item" style="display:inline-block; vertical-align:top; margin:10px 20px;">
+      <img src="<%- url_for(get_config('focus_wx_img')) %>" alt="微信公众号" width="180">
+      <div style="margin-top:8px;">关注公众号</div>
+    </div>
   </div>
 
 <% } %>
-
-

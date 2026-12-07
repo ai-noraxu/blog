@@ -98,7 +98,7 @@ donate: false
 donate_message: 欣赏此文？求鼓励，求支持！
 donate_wx_img: https://pic.imgdb.cn/item/637ae52916f2c2beb1b48bbb.jpg
 #支付宝收款码图片链接（填写后打赏区自动显示支付宝二维码）
-donate_alipay_img:
+donate_alipay_img: https://pic1.imgdb.cn/i/035AXVbuCc0ZCTfKWRISj7.jpg
 focus_wx_img: https://pic.imgdb.cn/item/637adceb16f2c2beb1a8d901.jpg
 toc_img: https://pic1.imgdb.cn/item/637adceb16f2c2beb1a8d901.jpg
 
